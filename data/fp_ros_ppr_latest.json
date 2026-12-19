@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-17T20:31:11.422209+00:00",
+  "scraped_at": "2026-12-19T19:47:14.534278+00:00",
   "rows": [
     {
       "id": "22968",
@@ -2914,19 +2914,19 @@
       "page_type": "redraft-wr"
     },
     {
-      "id": "8150",
+      "id": "8270",
       "ecr": "183",
-      "player": "Kansas City Chiefs",
+      "player": "San Francisco 49ers",
       "pos": "DST",
-      "team": "KC",
+      "team": "SF",
       "page_type": "redraft-overall"
     },
     {
-      "id": "8150",
+      "id": "8270",
       "ecr": "183",
-      "player": "Kansas City Chiefs",
+      "player": "San Francisco 49ers",
       "pos": "DST",
-      "team": "KC",
+      "team": "SF",
       "page_type": "redraft-dst"
     },
     {
@@ -2978,19 +2978,19 @@
       "page_type": "redraft-k"
     },
     {
-      "id": "8120",
+      "id": "8150",
       "ecr": "187",
-      "player": "Houston Texans",
+      "player": "Kansas City Chiefs",
       "pos": "DST",
-      "team": "HOU",
+      "team": "KC",
       "page_type": "redraft-overall"
     },
     {
-      "id": "8120",
+      "id": "8150",
       "ecr": "187",
-      "player": "Houston Texans",
+      "player": "Kansas City Chiefs",
       "pos": "DST",
-      "team": "HOU",
+      "team": "KC",
       "page_type": "redraft-dst"
     },
     {
@@ -3042,19 +3042,19 @@
       "page_type": "redraft-rb"
     },
     {
-      "id": "8270",
+      "id": "8290",
       "ecr": "191",
-      "player": "San Francisco 49ers",
+      "player": "Tampa Bay Buccaneers",
       "pos": "DST",
-      "team": "SF",
+      "team": "TB",
       "page_type": "redraft-overall"
     },
     {
-      "id": "8270",
+      "id": "8290",
       "ecr": "191",
-      "player": "San Francisco 49ers",
+      "player": "Tampa Bay Buccaneers",
       "pos": "DST",
-      "team": "SF",
+      "team": "TB",
       "page_type": "redraft-dst"
     },
     {
@@ -3234,35 +3234,35 @@
       "page_type": "redraft-k"
     },
     {
-      "id": "8290",
+      "id": "8120",
       "ecr": "203",
-      "player": "Tampa Bay Buccaneers",
+      "player": "Houston Texans",
       "pos": "DST",
-      "team": "TB",
+      "team": "HOU",
       "page_type": "redraft-overall"
     },
     {
-      "id": "8290",
+      "id": "8120",
       "ecr": "203",
-      "player": "Tampa Bay Buccaneers",
+      "player": "Houston Texans",
       "pos": "DST",
-      "team": "TB",
+      "team": "HOU",
       "page_type": "redraft-dst"
     },
     {
-      "id": "13731",
+      "id": "14003",
       "ecr": "204",
-      "player": "Cairo Santos",
+      "player": "Jason Myers",
       "pos": "K",
-      "team": "CHI",
+      "team": "SEA",
       "page_type": "redraft-overall"
     },
     {
-      "id": "13731",
+      "id": "14003",
       "ecr": "204",
-      "player": "Cairo Santos",
+      "player": "Jason Myers",
       "pos": "K",
-      "team": "CHI",
+      "team": "SEA",
       "page_type": "redraft-k"
     },
     {
@@ -3282,19 +3282,19 @@
       "page_type": "redraft-te"
     },
     {
-      "id": "26763",
+      "id": "19760",
       "ecr": "206",
-      "player": "Spencer Shrader",
+      "player": "Tyler Bass",
       "pos": "K",
-      "team": "IND",
+      "team": "BUF",
       "page_type": "redraft-overall"
     },
     {
-      "id": "26763",
+      "id": "19760",
       "ecr": "206",
-      "player": "Spencer Shrader",
+      "player": "Tyler Bass",
       "pos": "K",
-      "team": "IND",
+      "team": "BUF",
       "page_type": "redraft-k"
     },
     {
@@ -3410,19 +3410,19 @@
       "page_type": "redraft-rb"
     },
     {
-      "id": "14003",
+      "id": "13731",
       "ecr": "214",
-      "player": "Jason Myers",
+      "player": "Cairo Santos",
       "pos": "K",
-      "team": "SEA",
+      "team": "CHI",
       "page_type": "redraft-overall"
     },
     {
-      "id": "14003",
+      "id": "13731",
       "ecr": "214",
-      "player": "Jason Myers",
+      "player": "Cairo Santos",
       "pos": "K",
-      "team": "SEA",
+      "team": "CHI",
       "page_type": "redraft-k"
     },
     {
@@ -3474,19 +3474,19 @@
       "page_type": "redraft-rb"
     },
     {
-      "id": "26075",
+      "id": "26763",
       "ecr": "218",
-      "player": "Jake Bates",
+      "player": "Spencer Shrader",
       "pos": "K",
-      "team": "DET",
+      "team": "IND",
       "page_type": "redraft-overall"
     },
     {
-      "id": "26075",
+      "id": "26763",
       "ecr": "218",
-      "player": "Jake Bates",
+      "player": "Spencer Shrader",
       "pos": "K",
-      "team": "DET",
+      "team": "IND",
       "page_type": "redraft-k"
     },
     {
@@ -3554,35 +3554,35 @@
       "page_type": "redraft-wr"
     },
     {
-      "id": "8280",
+      "id": "8060",
       "ecr": "223",
-      "player": "Los Angeles Rams",
+      "player": "Cincinnati Bengals",
       "pos": "DST",
-      "team": "LAR",
+      "team": "CIN",
       "page_type": "redraft-overall"
     },
     {
-      "id": "8280",
+      "id": "8060",
       "ecr": "223",
-      "player": "Los Angeles Rams",
+      "player": "Cincinnati Bengals",
       "pos": "DST",
-      "team": "LAR",
+      "team": "CIN",
       "page_type": "redraft-dst"
     },
     {
-      "id": "8060",
+      "id": "8030",
       "ecr": "224",
-      "player": "Cincinnati Bengals",
+      "player": "Buffalo Bills",
       "pos": "DST",
-      "team": "CIN",
+      "team": "BUF",
       "page_type": "redraft-overall"
     },
     {
-      "id": "8060",
+      "id": "8030",
       "ecr": "224",
-      "player": "Cincinnati Bengals",
+      "player": "Buffalo Bills",
       "pos": "DST",
-      "team": "CIN",
+      "team": "BUF",
       "page_type": "redraft-dst"
     },
     {
@@ -3602,19 +3602,19 @@
       "page_type": "redraft-rb"
     },
     {
-      "id": "19760",
+      "id": "26075",
       "ecr": "226",
-      "player": "Tyler Bass",
+      "player": "Jake Bates",
       "pos": "K",
-      "team": "BUF",
+      "team": "DET",
       "page_type": "redraft-overall"
     },
     {
-      "id": "19760",
+      "id": "26075",
       "ecr": "226",
-      "player": "Tyler Bass",
+      "player": "Jake Bates",
       "pos": "K",
-      "team": "BUF",
+      "team": "DET",
       "page_type": "redraft-k"
     },
     {
@@ -3730,19 +3730,19 @@
       "page_type": "redraft-wr"
     },
     {
-      "id": "8030",
+      "id": "8050",
       "ecr": "234",
-      "player": "Buffalo Bills",
+      "player": "Chicago Bears",
       "pos": "DST",
-      "team": "BUF",
+      "team": "CHI",
       "page_type": "redraft-overall"
     },
     {
-      "id": "8030",
+      "id": "8050",
       "ecr": "234",
-      "player": "Buffalo Bills",
+      "player": "Chicago Bears",
       "pos": "DST",
-      "team": "BUF",
+      "team": "CHI",
       "page_type": "redraft-dst"
     },
     {
@@ -3778,19 +3778,19 @@
       "page_type": "redraft-rb"
     },
     {
-      "id": "8050",
+      "id": "8280",
       "ecr": "237",
-      "player": "Chicago Bears",
+      "player": "Los Angeles Rams",
       "pos": "DST",
-      "team": "CHI",
+      "team": "LAR",
       "page_type": "redraft-overall"
     },
     {
-      "id": "8050",
+      "id": "8280",
       "ecr": "237",
-      "player": "Chicago Bears",
+      "player": "Los Angeles Rams",
       "pos": "DST",
-      "team": "CHI",
+      "team": "LAR",
       "page_type": "redraft-dst"
     },
     {
@@ -3810,19 +3810,19 @@
       "page_type": "redraft-k"
     },
     {
-      "id": "17575",
+      "id": "19058",
       "ecr": "239",
-      "player": "Eddy Pineiro",
+      "player": "Chase McLaughlin",
       "pos": "K",
-      "team": "SF",
+      "team": "TB",
       "page_type": "redraft-overall"
     },
     {
-      "id": "17575",
+      "id": "19058",
       "ecr": "239",
-      "player": "Eddy Pineiro",
+      "player": "Chase McLaughlin",
       "pos": "K",
-      "team": "SF",
+      "team": "TB",
       "page_type": "redraft-k"
     },
     {
@@ -3874,19 +3874,19 @@
       "page_type": "redraft-te"
     },
     {
-      "id": "19058",
+      "id": "17575",
       "ecr": "243",
-      "player": "Chase McLaughlin",
+      "player": "Eddy Pineiro",
       "pos": "K",
-      "team": "TB",
+      "team": "SF",
       "page_type": "redraft-overall"
     },
     {
-      "id": "19058",
+      "id": "17575",
       "ecr": "243",
-      "player": "Chase McLaughlin",
+      "player": "Eddy Pineiro",
       "pos": "K",
-      "team": "TB",
+      "team": "SF",
       "page_type": "redraft-k"
     },
     {
@@ -4018,19 +4018,19 @@
       "page_type": "redraft-dst"
     },
     {
-      "id": "8020",
+      "id": "8100",
       "ecr": "252",
-      "player": "Baltimore Ravens",
+      "player": "Detroit Lions",
       "pos": "DST",
-      "team": "BAL",
+      "team": "DET",
       "page_type": "redraft-overall"
     },
     {
-      "id": "8020",
+      "id": "8100",
       "ecr": "252",
-      "player": "Baltimore Ravens",
+      "player": "Detroit Lions",
       "pos": "DST",
-      "team": "BAL",
+      "team": "DET",
       "page_type": "redraft-dst"
     },
     {
@@ -4162,19 +4162,19 @@
       "page_type": "redraft-rb"
     },
     {
-      "id": "8230",
+      "id": "8020",
       "ecr": "261",
-      "player": "Philadelphia Eagles",
+      "player": "Baltimore Ravens",
       "pos": "DST",
-      "team": "PHI",
+      "team": "BAL",
       "page_type": "redraft-overall"
     },
     {
-      "id": "8230",
+      "id": "8020",
       "ecr": "261",
-      "player": "Philadelphia Eagles",
+      "player": "Baltimore Ravens",
       "pos": "DST",
-      "team": "PHI",
+      "team": "BAL",
       "page_type": "redraft-dst"
     },
     {
@@ -4194,19 +4194,19 @@
       "page_type": "redraft-wr"
     },
     {
-      "id": "23901",
+      "id": "18545",
       "ecr": "263",
-      "player": "Cameron Dicker",
+      "player": "Matt Gay",
       "pos": "K",
-      "team": "LAC",
+      "team": "LV",
       "page_type": "redraft-overall"
     },
     {
-      "id": "23901",
+      "id": "18545",
       "ecr": "263",
-      "player": "Cameron Dicker",
+      "player": "Matt Gay",
       "pos": "K",
-      "team": "LAC",
+      "team": "LV",
       "page_type": "redraft-k"
     },
     {
@@ -4242,19 +4242,19 @@
       "page_type": "redraft-wr"
     },
     {
-      "id": "8100",
+      "id": "8230",
       "ecr": "266",
-      "player": "Detroit Lions",
+      "player": "Philadelphia Eagles",
       "pos": "DST",
-      "team": "DET",
+      "team": "PHI",
       "page_type": "redraft-overall"
     },
     {
-      "id": "8100",
+      "id": "8230",
       "ecr": "266",
-      "player": "Detroit Lions",
+      "player": "Philadelphia Eagles",
       "pos": "DST",
-      "team": "DET",
+      "team": "PHI",
       "page_type": "redraft-dst"
     },
     {
@@ -4306,19 +4306,19 @@
       "page_type": "redraft-wr"
     },
     {
-      "id": "8220",
+      "id": "8190",
       "ecr": "270",
-      "player": "Las Vegas Raiders",
+      "player": "New Orleans Saints",
       "pos": "DST",
-      "team": "LV",
+      "team": "NO",
       "page_type": "redraft-overall"
     },
     {
-      "id": "8220",
+      "id": "8190",
       "ecr": "270",
-      "player": "Las Vegas Raiders",
+      "player": "New Orleans Saints",
       "pos": "DST",
-      "team": "LV",
+      "team": "NO",
       "page_type": "redraft-dst"
     },
     {
@@ -4354,35 +4354,35 @@
       "page_type": "redraft-wr"
     },
     {
-      "id": "18545",
+      "id": "23901",
       "ecr": "273",
-      "player": "Matt Gay",
+      "player": "Cameron Dicker",
       "pos": "K",
-      "team": "LV",
+      "team": "LAC",
       "page_type": "redraft-overall"
     },
     {
-      "id": "18545",
+      "id": "23901",
       "ecr": "273",
-      "player": "Matt Gay",
+      "player": "Cameron Dicker",
       "pos": "K",
-      "team": "LV",
+      "team": "LAC",
       "page_type": "redraft-k"
     },
     {
-      "id": "8190",
+      "id": "8010",
       "ecr": "274",
-      "player": "New Orleans Saints",
+      "player": "Atlanta Falcons",
       "pos": "DST",
-      "team": "NO",
+      "team": "ATL",
       "page_type": "redraft-overall"
     },
     {
-      "id": "8190",
+      "id": "8010",
       "ecr": "274",
-      "player": "New Orleans Saints",
+      "player": "Atlanta Falcons",
       "pos": "DST",
-      "team": "NO",
+      "team": "ATL",
       "page_type": "redraft-dst"
     },
     {
@@ -4466,19 +4466,19 @@
       "page_type": "redraft-qb"
     },
     {
-      "id": "28175",
+      "id": "17533",
       "ecr": "280",
-      "player": "Drew Stevens",
+      "player": "Jason Sanders",
       "pos": "K",
-      "team": "WAS",
+      "team": "NYJ",
       "page_type": "redraft-overall"
     },
     {
-      "id": "28175",
+      "id": "17533",
       "ecr": "280",
-      "player": "Drew Stevens",
+      "player": "Jason Sanders",
       "pos": "K",
-      "team": "WAS",
+      "team": "NYJ",
       "page_type": "redraft-k"
     },
     {
@@ -4498,19 +4498,19 @@
       "page_type": "redraft-rb"
     },
     {
-      "id": "27534",
+      "id": "28175",
       "ecr": "282",
-      "player": "Tyler Loop",
+      "player": "Drew Stevens",
       "pos": "K",
-      "team": "BAL",
+      "team": "WAS",
       "page_type": "redraft-overall"
     },
     {
-      "id": "27534",
+      "id": "28175",
       "ecr": "282",
-      "player": "Tyler Loop",
+      "player": "Drew Stevens",
       "pos": "K",
-      "team": "BAL",
+      "team": "WAS",
       "page_type": "redraft-k"
     },
     {
@@ -4546,19 +4546,19 @@
       "page_type": "redraft-wr"
     },
     {
-      "id": "8010",
+      "id": "8210",
       "ecr": "285",
-      "player": "Atlanta Falcons",
+      "player": "New York Jets",
       "pos": "DST",
-      "team": "ATL",
+      "team": "NYJ",
       "page_type": "redraft-overall"
     },
     {
-      "id": "8010",
+      "id": "8210",
       "ecr": "285",
-      "player": "Atlanta Falcons",
+      "player": "New York Jets",
       "pos": "DST",
-      "team": "ATL",
+      "team": "NYJ",
       "page_type": "redraft-dst"
     },
     {
@@ -4578,51 +4578,51 @@
       "page_type": "redraft-te"
     },
     {
-      "id": "8210",
+      "id": "8220",
       "ecr": "287",
-      "player": "New York Jets",
+      "player": "Las Vegas Raiders",
       "pos": "DST",
-      "team": "NYJ",
+      "team": "LV",
       "page_type": "redraft-overall"
     },
     {
-      "id": "8210",
+      "id": "8220",
       "ecr": "287",
-      "player": "New York Jets",
+      "player": "Las Vegas Raiders",
       "pos": "DST",
-      "team": "NYJ",
+      "team": "LV",
       "page_type": "redraft-dst"
     },
     {
-      "id": "17533",
+      "id": "25713",
       "ecr": "288",
-      "player": "Jason Sanders",
+      "player": "Andre Szmyt",
       "pos": "K",
-      "team": "NYJ",
+      "team": "CLE",
       "page_type": "redraft-overall"
     },
     {
-      "id": "17533",
+      "id": "25713",
       "ecr": "288",
-      "player": "Jason Sanders",
+      "player": "Andre Szmyt",
       "pos": "K",
-      "team": "NYJ",
+      "team": "CLE",
       "page_type": "redraft-k"
     },
     {
-      "id": "25713",
+      "id": "19028",
       "ecr": "289",
-      "player": "Andre Szmyt",
+      "player": "Joey Slye",
       "pos": "K",
-      "team": "CLE",
+      "team": "TEN",
       "page_type": "redraft-overall"
     },
     {
-      "id": "25713",
+      "id": "19028",
       "ecr": "289",
-      "player": "Andre Szmyt",
+      "player": "Joey Slye",
       "pos": "K",
-      "team": "CLE",
+      "team": "TEN",
       "page_type": "redraft-k"
     },
     {
@@ -4946,19 +4946,19 @@
       "page_type": "redraft-rb"
     },
     {
-      "id": "28176",
+      "id": "27534",
       "ecr": "310",
-      "player": "Dominic Zvada",
+      "player": "Tyler Loop",
       "pos": "K",
-      "team": "NYG",
+      "team": "BAL",
       "page_type": "redraft-overall"
     },
     {
-      "id": "28176",
+      "id": "27534",
       "ecr": "310",
-      "player": "Dominic Zvada",
+      "player": "Tyler Loop",
       "pos": "K",
-      "team": "NYG",
+      "team": "BAL",
       "page_type": "redraft-k"
     },
     {
@@ -5234,19 +5234,19 @@
       "page_type": "redraft-te"
     },
     {
-      "id": "19028",
+      "id": "28176",
       "ecr": "328",
-      "player": "Joey Slye",
+      "player": "Dominic Zvada",
       "pos": "K",
-      "team": "TEN",
+      "team": "NYG",
       "page_type": "redraft-overall"
     },
     {
-      "id": "19028",
+      "id": "28176",
       "ecr": "328",
-      "player": "Joey Slye",
+      "player": "Dominic Zvada",
       "pos": "K",
-      "team": "TEN",
+      "team": "NYG",
       "page_type": "redraft-k"
     },
     {
@@ -6102,7 +6102,7 @@
       "ecr": "382",
       "player": "Jaleel McLaughlin",
       "pos": "RB",
-      "team": "LAC",
+      "team": "FA",
       "page_type": "redraft-overall"
     },
     {
@@ -6110,7 +6110,7 @@
       "ecr": "382",
       "player": "Jaleel McLaughlin",
       "pos": "RB",
-      "team": "LAC",
+      "team": "FA",
       "page_type": "redraft-rb"
     },
     {
