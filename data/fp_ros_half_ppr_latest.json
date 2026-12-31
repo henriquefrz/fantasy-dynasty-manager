@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-29T22:10:55.864435+00:00",
+  "scraped_at": "2026-12-31T21:50:36.982036+00:00",
   "rows": [
     {
       "id": "22968",
@@ -818,19 +818,19 @@
       "page_type": "redraft-rb"
     },
     {
-      "id": "24346",
+      "id": "25324",
       "ecr": "52",
-      "player": "Braelon Allen",
+      "player": "Chase Brown",
       "pos": "RB",
-      "team": "NYJ",
+      "team": "CIN",
       "page_type": "redraft-overall"
     },
     {
-      "id": "24346",
+      "id": "25324",
       "ecr": "52",
-      "player": "Braelon Allen",
+      "player": "Chase Brown",
       "pos": "RB",
-      "team": "NYJ",
+      "team": "CIN",
       "page_type": "redraft-rb"
     },
     {
@@ -850,24 +850,40 @@
       "page_type": "redraft-wr"
     },
     {
-      "id": "25324",
+      "id": "24346",
       "ecr": "54",
-      "player": "Chase Brown",
+      "player": "Braelon Allen",
       "pos": "RB",
-      "team": "CIN",
+      "team": "NYJ",
       "page_type": "redraft-overall"
     },
     {
-      "id": "25324",
+      "id": "24346",
       "ecr": "54",
-      "player": "Chase Brown",
+      "player": "Braelon Allen",
       "pos": "RB",
-      "team": "CIN",
+      "team": "NYJ",
+      "page_type": "redraft-rb"
+    },
+    {
+      "id": "24209",
+      "ecr": "55",
+      "player": "Jaylen Warren",
+      "pos": "RB",
+      "team": "PIT",
+      "page_type": "redraft-overall"
+    },
+    {
+      "id": "24209",
+      "ecr": "55",
+      "player": "Jaylen Warren",
+      "pos": "RB",
+      "team": "PIT",
       "page_type": "redraft-rb"
     },
     {
       "id": "27331",
-      "ecr": "55",
+      "ecr": "56",
       "player": "KC Concepcion Jr.",
       "pos": "WR",
       "team": "CLE",
@@ -875,27 +891,11 @@
     },
     {
       "id": "27331",
-      "ecr": "55",
+      "ecr": "56",
       "player": "KC Concepcion Jr.",
       "pos": "WR",
       "team": "CLE",
       "page_type": "redraft-wr"
-    },
-    {
-      "id": "24209",
-      "ecr": "56",
-      "player": "Jaylen Warren",
-      "pos": "RB",
-      "team": "PIT",
-      "page_type": "redraft-overall"
-    },
-    {
-      "id": "24209",
-      "ecr": "56",
-      "player": "Jaylen Warren",
-      "pos": "RB",
-      "team": "PIT",
-      "page_type": "redraft-rb"
     },
     {
       "id": "22936",
@@ -930,24 +930,8 @@
       "page_type": "redraft-qb"
     },
     {
-      "id": "26122",
-      "ecr": "59",
-      "player": "Ladd McConkey",
-      "pos": "WR",
-      "team": "LAC",
-      "page_type": "redraft-overall"
-    },
-    {
-      "id": "26122",
-      "ecr": "59",
-      "player": "Ladd McConkey",
-      "pos": "WR",
-      "team": "LAC",
-      "page_type": "redraft-wr"
-    },
-    {
       "id": "25984",
-      "ecr": "60",
+      "ecr": "59",
       "player": "Ollie Gordon II",
       "pos": "RB",
       "team": "MIA",
@@ -955,11 +939,27 @@
     },
     {
       "id": "25984",
-      "ecr": "60",
+      "ecr": "59",
       "player": "Ollie Gordon II",
       "pos": "RB",
       "team": "MIA",
       "page_type": "redraft-rb"
+    },
+    {
+      "id": "26122",
+      "ecr": "60",
+      "player": "Ladd McConkey",
+      "pos": "WR",
+      "team": "LAC",
+      "page_type": "redraft-overall"
+    },
+    {
+      "id": "26122",
+      "ecr": "60",
+      "player": "Ladd McConkey",
+      "pos": "WR",
+      "team": "LAC",
+      "page_type": "redraft-wr"
     },
     {
       "id": "18219",
@@ -1378,8 +1378,24 @@
       "page_type": "redraft-qb"
     },
     {
-      "id": "11594",
+      "id": "25403",
       "ecr": "87",
+      "player": "Jeremiyah Love",
+      "pos": "RB",
+      "team": "ARI",
+      "page_type": "redraft-overall"
+    },
+    {
+      "id": "25403",
+      "ecr": "87",
+      "player": "Jeremiyah Love",
+      "pos": "RB",
+      "team": "ARI",
+      "page_type": "redraft-rb"
+    },
+    {
+      "id": "11594",
+      "ecr": "88",
       "player": "Travis Kelce",
       "pos": "TE",
       "team": "KC",
@@ -1387,7 +1403,7 @@
     },
     {
       "id": "11594",
-      "ecr": "87",
+      "ecr": "88",
       "player": "Travis Kelce",
       "pos": "TE",
       "team": "KC",
@@ -1395,7 +1411,7 @@
     },
     {
       "id": "23064",
-      "ecr": "88",
+      "ecr": "89",
       "player": "Marvin Harrison Jr.",
       "pos": "WR",
       "team": "HOU",
@@ -1403,27 +1419,11 @@
     },
     {
       "id": "23064",
-      "ecr": "88",
+      "ecr": "89",
       "player": "Marvin Harrison Jr.",
       "pos": "WR",
       "team": "HOU",
       "page_type": "redraft-wr"
-    },
-    {
-      "id": "25403",
-      "ecr": "89",
-      "player": "Jeremiyah Love",
-      "pos": "RB",
-      "team": "ARI",
-      "page_type": "redraft-overall"
-    },
-    {
-      "id": "25403",
-      "ecr": "89",
-      "player": "Jeremiyah Love",
-      "pos": "RB",
-      "team": "ARI",
-      "page_type": "redraft-rb"
     },
     {
       "id": "18244",
@@ -1458,24 +1458,8 @@
       "page_type": "redraft-qb"
     },
     {
-      "id": "16423",
-      "ecr": "92",
-      "player": "Samaje Perine",
-      "pos": "RB",
-      "team": "CIN",
-      "page_type": "redraft-overall"
-    },
-    {
-      "id": "16423",
-      "ecr": "92",
-      "player": "Samaje Perine",
-      "pos": "RB",
-      "team": "CIN",
-      "page_type": "redraft-rb"
-    },
-    {
       "id": "18290",
-      "ecr": "93",
+      "ecr": "92",
       "player": "T.J. Hockenson",
       "pos": "TE",
       "team": "MIN",
@@ -1483,7 +1467,7 @@
     },
     {
       "id": "18290",
-      "ecr": "93",
+      "ecr": "92",
       "player": "T.J. Hockenson",
       "pos": "TE",
       "team": "MIN",
@@ -1491,7 +1475,7 @@
     },
     {
       "id": "24347",
-      "ecr": "94",
+      "ecr": "93",
       "player": "Anthony Richardson Sr.",
       "pos": "QB",
       "team": "IND",
@@ -1499,7 +1483,7 @@
     },
     {
       "id": "24347",
-      "ecr": "94",
+      "ecr": "93",
       "player": "Anthony Richardson Sr.",
       "pos": "QB",
       "team": "IND",
@@ -1507,7 +1491,7 @@
     },
     {
       "id": "23107",
-      "ecr": "95",
+      "ecr": "94",
       "player": "Jordan Addison",
       "pos": "WR",
       "team": "MIN",
@@ -1515,7 +1499,7 @@
     },
     {
       "id": "23107",
-      "ecr": "95",
+      "ecr": "94",
       "player": "Jordan Addison",
       "pos": "WR",
       "team": "MIN",
@@ -1523,7 +1507,7 @@
     },
     {
       "id": "26434",
-      "ecr": "96",
+      "ecr": "95",
       "player": "Tyler Warren",
       "pos": "TE",
       "team": "IND",
@@ -1531,7 +1515,7 @@
     },
     {
       "id": "26434",
-      "ecr": "96",
+      "ecr": "95",
       "player": "Tyler Warren",
       "pos": "TE",
       "team": "IND",
@@ -1539,7 +1523,7 @@
     },
     {
       "id": "22982",
-      "ecr": "97",
+      "ecr": "96",
       "player": "Breece Hall",
       "pos": "RB",
       "team": "NYJ",
@@ -1547,7 +1531,7 @@
     },
     {
       "id": "22982",
-      "ecr": "97",
+      "ecr": "96",
       "player": "Breece Hall",
       "pos": "RB",
       "team": "NYJ",
@@ -1555,7 +1539,7 @@
     },
     {
       "id": "18256",
-      "ecr": "98",
+      "ecr": "97",
       "player": "Justice Hill",
       "pos": "RB",
       "team": "BAL",
@@ -1563,31 +1547,15 @@
     },
     {
       "id": "18256",
-      "ecr": "98",
+      "ecr": "97",
       "player": "Justice Hill",
       "pos": "RB",
       "team": "BAL",
       "page_type": "redraft-rb"
     },
     {
-      "id": "22900",
-      "ecr": "99",
-      "player": "Bryce Young",
-      "pos": "QB",
-      "team": "CAR",
-      "page_type": "redraft-overall"
-    },
-    {
-      "id": "22900",
-      "ecr": "99",
-      "player": "Bryce Young",
-      "pos": "QB",
-      "team": "CAR",
-      "page_type": "redraft-qb"
-    },
-    {
       "id": "27142",
-      "ecr": "100",
+      "ecr": "98",
       "player": "RJ Harvey",
       "pos": "RB",
       "team": "DEN",
@@ -1595,11 +1563,43 @@
     },
     {
       "id": "27142",
-      "ecr": "100",
+      "ecr": "98",
       "player": "RJ Harvey",
       "pos": "RB",
       "team": "DEN",
       "page_type": "redraft-rb"
+    },
+    {
+      "id": "25391",
+      "ecr": "99",
+      "player": "Quinshon Judkins",
+      "pos": "RB",
+      "team": "CLE",
+      "page_type": "redraft-overall"
+    },
+    {
+      "id": "25391",
+      "ecr": "99",
+      "player": "Quinshon Judkins",
+      "pos": "RB",
+      "team": "CLE",
+      "page_type": "redraft-rb"
+    },
+    {
+      "id": "22900",
+      "ecr": "100",
+      "player": "Bryce Young",
+      "pos": "QB",
+      "team": "CAR",
+      "page_type": "redraft-overall"
+    },
+    {
+      "id": "22900",
+      "ecr": "100",
+      "player": "Bryce Young",
+      "pos": "QB",
+      "team": "CAR",
+      "page_type": "redraft-qb"
     },
     {
       "id": "22978",
@@ -1618,104 +1618,8 @@
       "page_type": "redraft-te"
     },
     {
-      "id": "27059",
-      "ecr": "102",
-      "player": "Elic Ayomanor",
-      "pos": "WR",
-      "team": "TEN",
-      "page_type": "redraft-overall"
-    },
-    {
-      "id": "27059",
-      "ecr": "102",
-      "player": "Elic Ayomanor",
-      "pos": "WR",
-      "team": "TEN",
-      "page_type": "redraft-wr"
-    },
-    {
-      "id": "12123",
-      "ecr": "103",
-      "player": "Davante Adams",
-      "pos": "WR",
-      "team": "LAR",
-      "page_type": "redraft-overall"
-    },
-    {
-      "id": "12123",
-      "ecr": "103",
-      "player": "Davante Adams",
-      "pos": "WR",
-      "team": "LAR",
-      "page_type": "redraft-wr"
-    },
-    {
-      "id": "25332",
-      "ecr": "104",
-      "player": "Xavier Hutchinson",
-      "pos": "WR",
-      "team": "HOU",
-      "page_type": "redraft-overall"
-    },
-    {
-      "id": "25332",
-      "ecr": "104",
-      "player": "Xavier Hutchinson",
-      "pos": "WR",
-      "team": "HOU",
-      "page_type": "redraft-wr"
-    },
-    {
-      "id": "26398",
-      "ecr": "105",
-      "player": "Ryan Flournoy",
-      "pos": "WR",
-      "team": "DAL",
-      "page_type": "redraft-overall"
-    },
-    {
-      "id": "26398",
-      "ecr": "105",
-      "player": "Ryan Flournoy",
-      "pos": "WR",
-      "team": "DAL",
-      "page_type": "redraft-wr"
-    },
-    {
-      "id": "25420",
-      "ecr": "106",
-      "player": "Makai Lemon",
-      "pos": "WR",
-      "team": "PHI",
-      "page_type": "redraft-overall"
-    },
-    {
-      "id": "25420",
-      "ecr": "106",
-      "player": "Makai Lemon",
-      "pos": "WR",
-      "team": "PHI",
-      "page_type": "redraft-wr"
-    },
-    {
-      "id": "25391",
-      "ecr": "107",
-      "player": "Quinshon Judkins",
-      "pos": "RB",
-      "team": "CLE",
-      "page_type": "redraft-overall"
-    },
-    {
-      "id": "25391",
-      "ecr": "107",
-      "player": "Quinshon Judkins",
-      "pos": "RB",
-      "team": "CLE",
-      "page_type": "redraft-rb"
-    },
-    {
       "id": "25885",
-      "ecr": "108",
+      "ecr": "102",
       "player": "Emanuel Wilson",
       "pos": "RB",
       "team": "SEA",
@@ -1723,15 +1627,95 @@
     },
     {
       "id": "25885",
-      "ecr": "108",
+      "ecr": "102",
       "player": "Emanuel Wilson",
       "pos": "RB",
       "team": "SEA",
       "page_type": "redraft-rb"
     },
     {
+      "id": "27059",
+      "ecr": "103",
+      "player": "Elic Ayomanor",
+      "pos": "WR",
+      "team": "TEN",
+      "page_type": "redraft-overall"
+    },
+    {
+      "id": "27059",
+      "ecr": "103",
+      "player": "Elic Ayomanor",
+      "pos": "WR",
+      "team": "TEN",
+      "page_type": "redraft-wr"
+    },
+    {
+      "id": "12123",
+      "ecr": "104",
+      "player": "Davante Adams",
+      "pos": "WR",
+      "team": "LAR",
+      "page_type": "redraft-overall"
+    },
+    {
+      "id": "12123",
+      "ecr": "104",
+      "player": "Davante Adams",
+      "pos": "WR",
+      "team": "LAR",
+      "page_type": "redraft-wr"
+    },
+    {
+      "id": "25332",
+      "ecr": "105",
+      "player": "Xavier Hutchinson",
+      "pos": "WR",
+      "team": "HOU",
+      "page_type": "redraft-overall"
+    },
+    {
+      "id": "25332",
+      "ecr": "105",
+      "player": "Xavier Hutchinson",
+      "pos": "WR",
+      "team": "HOU",
+      "page_type": "redraft-wr"
+    },
+    {
+      "id": "26398",
+      "ecr": "106",
+      "player": "Ryan Flournoy",
+      "pos": "WR",
+      "team": "DAL",
+      "page_type": "redraft-overall"
+    },
+    {
+      "id": "26398",
+      "ecr": "106",
+      "player": "Ryan Flournoy",
+      "pos": "WR",
+      "team": "DAL",
+      "page_type": "redraft-wr"
+    },
+    {
+      "id": "25420",
+      "ecr": "107",
+      "player": "Makai Lemon",
+      "pos": "WR",
+      "team": "PHI",
+      "page_type": "redraft-overall"
+    },
+    {
+      "id": "25420",
+      "ecr": "107",
+      "player": "Makai Lemon",
+      "pos": "WR",
+      "team": "PHI",
+      "page_type": "redraft-wr"
+    },
+    {
       "id": "25247",
-      "ecr": "109",
+      "ecr": "108",
       "player": "Dalton Kincaid",
       "pos": "TE",
       "team": "BUF",
@@ -1739,7 +1723,7 @@
     },
     {
       "id": "25247",
-      "ecr": "109",
+      "ecr": "108",
       "player": "Dalton Kincaid",
       "pos": "TE",
       "team": "BUF",
@@ -1747,7 +1731,7 @@
     },
     {
       "id": "28013",
-      "ecr": "110",
+      "ecr": "109",
       "player": "Fernando Mendoza",
       "pos": "QB",
       "team": "LV",
@@ -1755,7 +1739,7 @@
     },
     {
       "id": "28013",
-      "ecr": "110",
+      "ecr": "109",
       "player": "Fernando Mendoza",
       "pos": "QB",
       "team": "LV",
@@ -1763,7 +1747,7 @@
     },
     {
       "id": "27994",
-      "ecr": "111",
+      "ecr": "110",
       "player": "Malachi Fields",
       "pos": "WR",
       "team": "NYG",
@@ -1771,7 +1755,7 @@
     },
     {
       "id": "27994",
-      "ecr": "111",
+      "ecr": "110",
       "player": "Malachi Fields",
       "pos": "WR",
       "team": "NYG",
@@ -1779,7 +1763,7 @@
     },
     {
       "id": "28127",
-      "ecr": "112",
+      "ecr": "111",
       "player": "Omar Cooper Jr.",
       "pos": "WR",
       "team": "NYJ",
@@ -1787,7 +1771,7 @@
     },
     {
       "id": "28127",
-      "ecr": "112",
+      "ecr": "111",
       "player": "Omar Cooper Jr.",
       "pos": "WR",
       "team": "NYJ",
@@ -1795,7 +1779,7 @@
     },
     {
       "id": "27337",
-      "ecr": "113",
+      "ecr": "112",
       "player": "Ja'Kobi Lane",
       "pos": "WR",
       "team": "BAL",
@@ -1803,7 +1787,7 @@
     },
     {
       "id": "27337",
-      "ecr": "113",
+      "ecr": "112",
       "player": "Ja'Kobi Lane",
       "pos": "WR",
       "team": "BAL",
@@ -1811,7 +1795,7 @@
     },
     {
       "id": "26006",
-      "ecr": "114",
+      "ecr": "113",
       "player": "Colston Loveland",
       "pos": "TE",
       "team": "CHI",
@@ -1819,7 +1803,7 @@
     },
     {
       "id": "26006",
-      "ecr": "114",
+      "ecr": "113",
       "player": "Colston Loveland",
       "pos": "TE",
       "team": "CHI",
@@ -1827,7 +1811,7 @@
     },
     {
       "id": "22902",
-      "ecr": "115",
+      "ecr": "114",
       "player": "Jayden Daniels",
       "pos": "QB",
       "team": "WAS",
@@ -1835,7 +1819,7 @@
     },
     {
       "id": "22902",
-      "ecr": "115",
+      "ecr": "114",
       "player": "Jayden Daniels",
       "pos": "QB",
       "team": "WAS",
@@ -1843,7 +1827,7 @@
     },
     {
       "id": "23081",
-      "ecr": "116",
+      "ecr": "115",
       "player": "Spencer Rattler",
       "pos": "QB",
       "team": "NO",
@@ -1851,11 +1835,27 @@
     },
     {
       "id": "23081",
-      "ecr": "116",
+      "ecr": "115",
       "player": "Spencer Rattler",
       "pos": "QB",
       "team": "NO",
       "page_type": "redraft-qb"
+    },
+    {
+      "id": "16423",
+      "ecr": "116",
+      "player": "Samaje Perine",
+      "pos": "RB",
+      "team": "CIN",
+      "page_type": "redraft-overall"
+    },
+    {
+      "id": "16423",
+      "ecr": "116",
+      "player": "Samaje Perine",
+      "pos": "RB",
+      "team": "CIN",
+      "page_type": "redraft-rb"
     },
     {
       "id": "23054",

@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-29T22:10:55.646596+00:00",
+  "scraped_at": "2026-12-31T21:50:36.793453+00:00",
   "rows": [
     {
       "id": "22968",
@@ -882,24 +882,8 @@
       "page_type": "redraft-rb"
     },
     {
-      "id": "15600",
-      "ecr": "56",
-      "player": "Dak Prescott",
-      "pos": "QB",
-      "team": "DAL",
-      "page_type": "redraft-overall"
-    },
-    {
-      "id": "15600",
-      "ecr": "56",
-      "player": "Dak Prescott",
-      "pos": "QB",
-      "team": "DAL",
-      "page_type": "redraft-qb"
-    },
-    {
       "id": "25324",
-      "ecr": "57",
+      "ecr": "56",
       "player": "Chase Brown",
       "pos": "RB",
       "team": "CIN",
@@ -907,11 +891,27 @@
     },
     {
       "id": "25324",
-      "ecr": "57",
+      "ecr": "56",
       "player": "Chase Brown",
       "pos": "RB",
       "team": "CIN",
       "page_type": "redraft-rb"
+    },
+    {
+      "id": "15600",
+      "ecr": "57",
+      "player": "Dak Prescott",
+      "pos": "QB",
+      "team": "DAL",
+      "page_type": "redraft-overall"
+    },
+    {
+      "id": "15600",
+      "ecr": "57",
+      "player": "Dak Prescott",
+      "pos": "QB",
+      "team": "DAL",
+      "page_type": "redraft-qb"
     },
     {
       "id": "24209",
@@ -1026,56 +1026,8 @@
       "page_type": "redraft-te"
     },
     {
-      "id": "13981",
-      "ecr": "65",
-      "player": "Stefon Diggs",
-      "pos": "WR",
-      "team": "WAS",
-      "page_type": "redraft-overall"
-    },
-    {
-      "id": "13981",
-      "ecr": "65",
-      "player": "Stefon Diggs",
-      "pos": "WR",
-      "team": "WAS",
-      "page_type": "redraft-wr"
-    },
-    {
-      "id": "28135",
-      "ecr": "66",
-      "player": "Caleb Douglas",
-      "pos": "WR",
-      "team": "MIA",
-      "page_type": "redraft-overall"
-    },
-    {
-      "id": "28135",
-      "ecr": "66",
-      "player": "Caleb Douglas",
-      "pos": "WR",
-      "team": "MIA",
-      "page_type": "redraft-wr"
-    },
-    {
-      "id": "26403",
-      "ecr": "67",
-      "player": "Jalen Coker",
-      "pos": "WR",
-      "team": "CAR",
-      "page_type": "redraft-overall"
-    },
-    {
-      "id": "26403",
-      "ecr": "67",
-      "player": "Jalen Coker",
-      "pos": "WR",
-      "team": "CAR",
-      "page_type": "redraft-wr"
-    },
-    {
       "id": "24346",
-      "ecr": "68",
+      "ecr": "65",
       "player": "Braelon Allen",
       "pos": "RB",
       "team": "NYJ",
@@ -1083,95 +1035,63 @@
     },
     {
       "id": "24346",
-      "ecr": "68",
+      "ecr": "65",
       "player": "Braelon Allen",
       "pos": "RB",
       "team": "NYJ",
       "page_type": "redraft-rb"
     },
     {
-      "id": "25418",
-      "ecr": "69",
-      "player": "Antonio Williams",
+      "id": "13981",
+      "ecr": "66",
+      "player": "Stefon Diggs",
       "pos": "WR",
       "team": "WAS",
       "page_type": "redraft-overall"
     },
     {
-      "id": "25418",
-      "ecr": "69",
-      "player": "Antonio Williams",
+      "id": "13981",
+      "ecr": "66",
+      "player": "Stefon Diggs",
       "pos": "WR",
       "team": "WAS",
       "page_type": "redraft-wr"
     },
     {
-      "id": "27449",
-      "ecr": "70",
-      "player": "Konata Mumpfield",
+      "id": "28135",
+      "ecr": "67",
+      "player": "Caleb Douglas",
       "pos": "WR",
-      "team": "LAR",
+      "team": "MIA",
       "page_type": "redraft-overall"
     },
     {
-      "id": "27449",
-      "ecr": "70",
-      "player": "Konata Mumpfield",
+      "id": "28135",
+      "ecr": "67",
+      "player": "Caleb Douglas",
       "pos": "WR",
-      "team": "LAR",
+      "team": "MIA",
       "page_type": "redraft-wr"
     },
     {
-      "id": "23113",
-      "ecr": "71",
-      "player": "Rashee Rice",
+      "id": "26403",
+      "ecr": "68",
+      "player": "Jalen Coker",
       "pos": "WR",
-      "team": "KC",
+      "team": "CAR",
       "page_type": "redraft-overall"
     },
     {
-      "id": "23113",
-      "ecr": "71",
-      "player": "Rashee Rice",
+      "id": "26403",
+      "ecr": "68",
+      "player": "Jalen Coker",
       "pos": "WR",
-      "team": "KC",
-      "page_type": "redraft-wr"
-    },
-    {
-      "id": "24706",
-      "ecr": "72",
-      "player": "Josh Downs",
-      "pos": "WR",
-      "team": "KC",
-      "page_type": "redraft-overall"
-    },
-    {
-      "id": "24706",
-      "ecr": "72",
-      "player": "Josh Downs",
-      "pos": "WR",
-      "team": "KC",
-      "page_type": "redraft-wr"
-    },
-    {
-      "id": "23062",
-      "ecr": "73",
-      "player": "Emeka Egbuka",
-      "pos": "WR",
-      "team": "TB",
-      "page_type": "redraft-overall"
-    },
-    {
-      "id": "23062",
-      "ecr": "73",
-      "player": "Emeka Egbuka",
-      "pos": "WR",
-      "team": "TB",
+      "team": "CAR",
       "page_type": "redraft-wr"
     },
     {
       "id": "25984",
-      "ecr": "74",
+      "ecr": "69",
       "player": "Ollie Gordon II",
       "pos": "RB",
       "team": "MIA",
@@ -1179,11 +1099,91 @@
     },
     {
       "id": "25984",
-      "ecr": "74",
+      "ecr": "69",
       "player": "Ollie Gordon II",
       "pos": "RB",
       "team": "MIA",
       "page_type": "redraft-rb"
+    },
+    {
+      "id": "25418",
+      "ecr": "70",
+      "player": "Antonio Williams",
+      "pos": "WR",
+      "team": "WAS",
+      "page_type": "redraft-overall"
+    },
+    {
+      "id": "25418",
+      "ecr": "70",
+      "player": "Antonio Williams",
+      "pos": "WR",
+      "team": "WAS",
+      "page_type": "redraft-wr"
+    },
+    {
+      "id": "27449",
+      "ecr": "71",
+      "player": "Konata Mumpfield",
+      "pos": "WR",
+      "team": "LAR",
+      "page_type": "redraft-overall"
+    },
+    {
+      "id": "27449",
+      "ecr": "71",
+      "player": "Konata Mumpfield",
+      "pos": "WR",
+      "team": "LAR",
+      "page_type": "redraft-wr"
+    },
+    {
+      "id": "23113",
+      "ecr": "72",
+      "player": "Rashee Rice",
+      "pos": "WR",
+      "team": "KC",
+      "page_type": "redraft-overall"
+    },
+    {
+      "id": "23113",
+      "ecr": "72",
+      "player": "Rashee Rice",
+      "pos": "WR",
+      "team": "KC",
+      "page_type": "redraft-wr"
+    },
+    {
+      "id": "24706",
+      "ecr": "73",
+      "player": "Josh Downs",
+      "pos": "WR",
+      "team": "KC",
+      "page_type": "redraft-overall"
+    },
+    {
+      "id": "24706",
+      "ecr": "73",
+      "player": "Josh Downs",
+      "pos": "WR",
+      "team": "KC",
+      "page_type": "redraft-wr"
+    },
+    {
+      "id": "23062",
+      "ecr": "74",
+      "player": "Emeka Egbuka",
+      "pos": "WR",
+      "team": "TB",
+      "page_type": "redraft-overall"
+    },
+    {
+      "id": "23062",
+      "ecr": "74",
+      "player": "Emeka Egbuka",
+      "pos": "WR",
+      "team": "TB",
+      "page_type": "redraft-wr"
     },
     {
       "id": "16413",
@@ -1234,56 +1234,8 @@
       "page_type": "redraft-wr"
     },
     {
-      "id": "28130",
-      "ecr": "78",
-      "player": "Ted Hurst III",
-      "pos": "WR",
-      "team": "TB",
-      "page_type": "redraft-overall"
-    },
-    {
-      "id": "28130",
-      "ecr": "78",
-      "player": "Ted Hurst III",
-      "pos": "WR",
-      "team": "TB",
-      "page_type": "redraft-wr"
-    },
-    {
-      "id": "19790",
-      "ecr": "79",
-      "player": "Jaylen Waddle",
-      "pos": "WR",
-      "team": "DEN",
-      "page_type": "redraft-overall"
-    },
-    {
-      "id": "19790",
-      "ecr": "79",
-      "player": "Jaylen Waddle",
-      "pos": "WR",
-      "team": "DEN",
-      "page_type": "redraft-wr"
-    },
-    {
-      "id": "27050",
-      "ecr": "80",
-      "player": "Harold Fannin Jr.",
-      "pos": "TE",
-      "team": "CLE",
-      "page_type": "redraft-overall"
-    },
-    {
-      "id": "27050",
-      "ecr": "80",
-      "player": "Harold Fannin Jr.",
-      "pos": "TE",
-      "team": "CLE",
-      "page_type": "redraft-te"
-    },
-    {
       "id": "19231",
-      "ecr": "81",
+      "ecr": "78",
       "player": "Travis Etienne Jr.",
       "pos": "RB",
       "team": "NO",
@@ -1291,11 +1243,59 @@
     },
     {
       "id": "19231",
-      "ecr": "81",
+      "ecr": "78",
       "player": "Travis Etienne Jr.",
       "pos": "RB",
       "team": "NO",
       "page_type": "redraft-rb"
+    },
+    {
+      "id": "28130",
+      "ecr": "79",
+      "player": "Ted Hurst III",
+      "pos": "WR",
+      "team": "TB",
+      "page_type": "redraft-overall"
+    },
+    {
+      "id": "28130",
+      "ecr": "79",
+      "player": "Ted Hurst III",
+      "pos": "WR",
+      "team": "TB",
+      "page_type": "redraft-wr"
+    },
+    {
+      "id": "19790",
+      "ecr": "80",
+      "player": "Jaylen Waddle",
+      "pos": "WR",
+      "team": "DEN",
+      "page_type": "redraft-overall"
+    },
+    {
+      "id": "19790",
+      "ecr": "80",
+      "player": "Jaylen Waddle",
+      "pos": "WR",
+      "team": "DEN",
+      "page_type": "redraft-wr"
+    },
+    {
+      "id": "27050",
+      "ecr": "81",
+      "player": "Harold Fannin Jr.",
+      "pos": "TE",
+      "team": "CLE",
+      "page_type": "redraft-overall"
+    },
+    {
+      "id": "27050",
+      "ecr": "81",
+      "player": "Harold Fannin Jr.",
+      "pos": "TE",
+      "team": "CLE",
+      "page_type": "redraft-te"
     },
     {
       "id": "15501",
@@ -1538,24 +1538,8 @@
       "page_type": "redraft-qb"
     },
     {
-      "id": "27316",
-      "ecr": "97",
-      "player": "Jacory Croskey-Merritt",
-      "pos": "RB",
-      "team": "WAS",
-      "page_type": "redraft-overall"
-    },
-    {
-      "id": "27316",
-      "ecr": "97",
-      "player": "Jacory Croskey-Merritt",
-      "pos": "RB",
-      "team": "WAS",
-      "page_type": "redraft-rb"
-    },
-    {
       "id": "26434",
-      "ecr": "98",
+      "ecr": "97",
       "player": "Tyler Warren",
       "pos": "TE",
       "team": "IND",
@@ -1563,11 +1547,27 @@
     },
     {
       "id": "26434",
-      "ecr": "98",
+      "ecr": "97",
       "player": "Tyler Warren",
       "pos": "TE",
       "team": "IND",
       "page_type": "redraft-te"
+    },
+    {
+      "id": "27316",
+      "ecr": "98",
+      "player": "Jacory Croskey-Merritt",
+      "pos": "RB",
+      "team": "WAS",
+      "page_type": "redraft-overall"
+    },
+    {
+      "id": "27316",
+      "ecr": "98",
+      "player": "Jacory Croskey-Merritt",
+      "pos": "RB",
+      "team": "WAS",
+      "page_type": "redraft-rb"
     },
     {
       "id": "12123",
@@ -1714,19 +1714,19 @@
       "page_type": "redraft-te"
     },
     {
-      "id": "16423",
+      "id": "15514",
       "ecr": "108",
-      "player": "Samaje Perine",
+      "player": "Derrick Henry",
       "pos": "RB",
-      "team": "CIN",
+      "team": "BAL",
       "page_type": "redraft-overall"
     },
     {
-      "id": "16423",
+      "id": "15514",
       "ecr": "108",
-      "player": "Samaje Perine",
+      "player": "Derrick Henry",
       "pos": "RB",
-      "team": "CIN",
+      "team": "BAL",
       "page_type": "redraft-rb"
     },
     {
@@ -1746,24 +1746,8 @@
       "page_type": "redraft-te"
     },
     {
-      "id": "15514",
-      "ecr": "110",
-      "player": "Derrick Henry",
-      "pos": "RB",
-      "team": "BAL",
-      "page_type": "redraft-overall"
-    },
-    {
-      "id": "15514",
-      "ecr": "110",
-      "player": "Derrick Henry",
-      "pos": "RB",
-      "team": "BAL",
-      "page_type": "redraft-rb"
-    },
-    {
       "id": "23081",
-      "ecr": "111",
+      "ecr": "110",
       "player": "Spencer Rattler",
       "pos": "QB",
       "team": "NO",
@@ -1771,11 +1755,27 @@
     },
     {
       "id": "23081",
-      "ecr": "111",
+      "ecr": "110",
       "player": "Spencer Rattler",
       "pos": "QB",
       "team": "NO",
       "page_type": "redraft-qb"
+    },
+    {
+      "id": "22982",
+      "ecr": "111",
+      "player": "Breece Hall",
+      "pos": "RB",
+      "team": "NYJ",
+      "page_type": "redraft-overall"
+    },
+    {
+      "id": "22982",
+      "ecr": "111",
+      "player": "Breece Hall",
+      "pos": "RB",
+      "team": "NYJ",
+      "page_type": "redraft-rb"
     },
     {
       "id": "25968",
@@ -1858,24 +1858,8 @@
       "page_type": "redraft-qb"
     },
     {
-      "id": "22982",
-      "ecr": "117",
-      "player": "Breece Hall",
-      "pos": "RB",
-      "team": "NYJ",
-      "page_type": "redraft-overall"
-    },
-    {
-      "id": "22982",
-      "ecr": "117",
-      "player": "Breece Hall",
-      "pos": "RB",
-      "team": "NYJ",
-      "page_type": "redraft-rb"
-    },
-    {
       "id": "24357",
-      "ecr": "118",
+      "ecr": "117",
       "player": "Adonai Mitchell",
       "pos": "WR",
       "team": "NYJ",
@@ -1883,7 +1867,7 @@
     },
     {
       "id": "24357",
-      "ecr": "118",
+      "ecr": "117",
       "player": "Adonai Mitchell",
       "pos": "WR",
       "team": "NYJ",
@@ -1891,7 +1875,7 @@
     },
     {
       "id": "19562",
-      "ecr": "119",
+      "ecr": "118",
       "player": "Juwan Johnson",
       "pos": "TE",
       "team": "NO",
@@ -1899,7 +1883,7 @@
     },
     {
       "id": "19562",
-      "ecr": "119",
+      "ecr": "118",
       "player": "Juwan Johnson",
       "pos": "TE",
       "team": "NO",
@@ -1907,7 +1891,7 @@
     },
     {
       "id": "11177",
-      "ecr": "120",
+      "ecr": "119",
       "player": "Kirk Cousins",
       "pos": "QB",
       "team": "MIN",
@@ -1915,7 +1899,7 @@
     },
     {
       "id": "11177",
-      "ecr": "120",
+      "ecr": "119",
       "player": "Kirk Cousins",
       "pos": "QB",
       "team": "MIN",
@@ -1923,7 +1907,7 @@
     },
     {
       "id": "25337",
-      "ecr": "121",
+      "ecr": "120",
       "player": "Tre Tucker",
       "pos": "WR",
       "team": "LV",
@@ -1931,11 +1915,27 @@
     },
     {
       "id": "25337",
-      "ecr": "121",
+      "ecr": "120",
       "player": "Tre Tucker",
       "pos": "WR",
       "team": "LV",
       "page_type": "redraft-wr"
+    },
+    {
+      "id": "25885",
+      "ecr": "121",
+      "player": "Emanuel Wilson",
+      "pos": "RB",
+      "team": "SEA",
+      "page_type": "redraft-overall"
+    },
+    {
+      "id": "25885",
+      "ecr": "121",
+      "player": "Emanuel Wilson",
+      "pos": "RB",
+      "team": "SEA",
+      "page_type": "redraft-rb"
     },
     {
       "id": "22795",
@@ -2018,24 +2018,8 @@
       "page_type": "redraft-te"
     },
     {
-      "id": "25885",
-      "ecr": "127",
-      "player": "Emanuel Wilson",
-      "pos": "RB",
-      "team": "SEA",
-      "page_type": "redraft-overall"
-    },
-    {
-      "id": "25885",
-      "ecr": "127",
-      "player": "Emanuel Wilson",
-      "pos": "RB",
-      "team": "SEA",
-      "page_type": "redraft-rb"
-    },
-    {
       "id": "25391",
-      "ecr": "128",
+      "ecr": "127",
       "player": "Quinshon Judkins",
       "pos": "RB",
       "team": "CLE",
@@ -2043,7 +2027,7 @@
     },
     {
       "id": "25391",
-      "ecr": "128",
+      "ecr": "127",
       "player": "Quinshon Judkins",
       "pos": "RB",
       "team": "CLE",
@@ -2051,7 +2035,7 @@
     },
     {
       "id": "26039",
-      "ecr": "129",
+      "ecr": "128",
       "player": "Germie Bernard",
       "pos": "WR",
       "team": "PIT",
@@ -2059,7 +2043,7 @@
     },
     {
       "id": "26039",
-      "ecr": "129",
+      "ecr": "128",
       "player": "Germie Bernard",
       "pos": "WR",
       "team": "PIT",
@@ -2067,7 +2051,7 @@
     },
     {
       "id": "23181",
-      "ecr": "130",
+      "ecr": "129",
       "player": "Cade Otton",
       "pos": "TE",
       "team": "TB",
@@ -2075,11 +2059,27 @@
     },
     {
       "id": "23181",
-      "ecr": "130",
+      "ecr": "129",
       "player": "Cade Otton",
       "pos": "TE",
       "team": "TB",
       "page_type": "redraft-te"
+    },
+    {
+      "id": "16423",
+      "ecr": "130",
+      "player": "Samaje Perine",
+      "pos": "RB",
+      "team": "CIN",
+      "page_type": "redraft-overall"
+    },
+    {
+      "id": "16423",
+      "ecr": "130",
+      "player": "Samaje Perine",
+      "pos": "RB",
+      "team": "CIN",
+      "page_type": "redraft-rb"
     },
     {
       "id": "23054",
@@ -2130,24 +2130,8 @@
       "page_type": "redraft-rb"
     },
     {
-      "id": "27102",
-      "ecr": "134",
-      "player": "Dylan Sampson",
-      "pos": "RB",
-      "team": "CLE",
-      "page_type": "redraft-overall"
-    },
-    {
-      "id": "27102",
-      "ecr": "134",
-      "player": "Dylan Sampson",
-      "pos": "RB",
-      "team": "CLE",
-      "page_type": "redraft-rb"
-    },
-    {
       "id": "24172",
-      "ecr": "135",
+      "ecr": "134",
       "player": "Tyler Allgeier",
       "pos": "RB",
       "team": "ARI",
@@ -2155,7 +2139,7 @@
     },
     {
       "id": "24172",
-      "ecr": "135",
+      "ecr": "134",
       "player": "Tyler Allgeier",
       "pos": "RB",
       "team": "ARI",
@@ -2163,7 +2147,7 @@
     },
     {
       "id": "23794",
-      "ecr": "136",
+      "ecr": "135",
       "player": "Romeo Doubs",
       "pos": "WR",
       "team": "NE",
@@ -2171,7 +2155,7 @@
     },
     {
       "id": "23794",
-      "ecr": "136",
+      "ecr": "135",
       "player": "Romeo Doubs",
       "pos": "WR",
       "team": "NE",
@@ -2179,7 +2163,7 @@
     },
     {
       "id": "15642",
-      "ecr": "137",
+      "ecr": "136",
       "player": "Jacoby Brissett",
       "pos": "QB",
       "team": "BAL",
@@ -2187,15 +2171,47 @@
     },
     {
       "id": "15642",
-      "ecr": "137",
+      "ecr": "136",
       "player": "Jacoby Brissett",
       "pos": "QB",
       "team": "BAL",
       "page_type": "redraft-qb"
     },
     {
-      "id": "25304",
+      "id": "27102",
+      "ecr": "137",
+      "player": "Dylan Sampson",
+      "pos": "RB",
+      "team": "CLE",
+      "page_type": "redraft-overall"
+    },
+    {
+      "id": "27102",
+      "ecr": "137",
+      "player": "Dylan Sampson",
+      "pos": "RB",
+      "team": "CLE",
+      "page_type": "redraft-rb"
+    },
+    {
+      "id": "22969",
       "ecr": "138",
+      "player": "Jordan Mason",
+      "pos": "RB",
+      "team": "MIN",
+      "page_type": "redraft-overall"
+    },
+    {
+      "id": "22969",
+      "ecr": "138",
+      "player": "Jordan Mason",
+      "pos": "RB",
+      "team": "MIN",
+      "page_type": "redraft-rb"
+    },
+    {
+      "id": "25304",
+      "ecr": "139",
       "player": "DeMario Douglas",
       "pos": "WR",
       "team": "NE",
@@ -2203,7 +2219,7 @@
     },
     {
       "id": "25304",
-      "ecr": "138",
+      "ecr": "139",
       "player": "DeMario Douglas",
       "pos": "WR",
       "team": "NE",
@@ -2211,7 +2227,7 @@
     },
     {
       "id": "26335",
-      "ecr": "139",
+      "ecr": "140",
       "player": "AJ Barner",
       "pos": "TE",
       "team": "SEA",
@@ -2219,27 +2235,11 @@
     },
     {
       "id": "26335",
-      "ecr": "139",
+      "ecr": "140",
       "player": "AJ Barner",
       "pos": "TE",
       "team": "SEA",
       "page_type": "redraft-te"
-    },
-    {
-      "id": "22969",
-      "ecr": "140",
-      "player": "Jordan Mason",
-      "pos": "RB",
-      "team": "MIN",
-      "page_type": "redraft-overall"
-    },
-    {
-      "id": "22969",
-      "ecr": "140",
-      "player": "Jordan Mason",
-      "pos": "RB",
-      "team": "MIN",
-      "page_type": "redraft-rb"
     },
     {
       "id": "23982",
@@ -2514,24 +2514,8 @@
       "page_type": "redraft-te"
     },
     {
-      "id": "19245",
-      "ecr": "158",
-      "player": "J.K. Dobbins",
-      "pos": "RB",
-      "team": "JAC",
-      "page_type": "redraft-overall"
-    },
-    {
-      "id": "19245",
-      "ecr": "158",
-      "player": "J.K. Dobbins",
-      "pos": "RB",
-      "team": "JAC",
-      "page_type": "redraft-rb"
-    },
-    {
       "id": "28143",
-      "ecr": "159",
+      "ecr": "158",
       "player": "Harrison Wallace III",
       "pos": "WR",
       "team": "ARI",
@@ -2539,7 +2523,7 @@
     },
     {
       "id": "28143",
-      "ecr": "159",
+      "ecr": "158",
       "player": "Harrison Wallace III",
       "pos": "WR",
       "team": "ARI",
@@ -2547,7 +2531,7 @@
     },
     {
       "id": "8240",
-      "ecr": "160",
+      "ecr": "159",
       "player": "Pittsburgh Steelers",
       "pos": "DST",
       "team": "PIT",
@@ -2555,11 +2539,27 @@
     },
     {
       "id": "8240",
-      "ecr": "160",
+      "ecr": "159",
       "player": "Pittsburgh Steelers",
       "pos": "DST",
       "team": "PIT",
       "page_type": "redraft-dst"
+    },
+    {
+      "id": "19245",
+      "ecr": "160",
+      "player": "J.K. Dobbins",
+      "pos": "RB",
+      "team": "JAC",
+      "page_type": "redraft-overall"
+    },
+    {
+      "id": "19245",
+      "ecr": "160",
+      "player": "J.K. Dobbins",
+      "pos": "RB",
+      "team": "JAC",
+      "page_type": "redraft-rb"
     },
     {
       "id": "19372",
@@ -2578,24 +2578,8 @@
       "page_type": "redraft-te"
     },
     {
-      "id": "8090",
-      "ecr": "162",
-      "player": "Denver Broncos",
-      "pos": "DST",
-      "team": "DEN",
-      "page_type": "redraft-overall"
-    },
-    {
-      "id": "8090",
-      "ecr": "162",
-      "player": "Denver Broncos",
-      "pos": "DST",
-      "team": "DEN",
-      "page_type": "redraft-dst"
-    },
-    {
       "id": "23059",
-      "ecr": "163",
+      "ecr": "162",
       "player": "Kyren Williams",
       "pos": "RB",
       "team": "LAR",
@@ -2603,11 +2587,27 @@
     },
     {
       "id": "23059",
-      "ecr": "163",
+      "ecr": "162",
       "player": "Kyren Williams",
       "pos": "RB",
       "team": "LAR",
       "page_type": "redraft-rb"
+    },
+    {
+      "id": "8090",
+      "ecr": "163",
+      "player": "Denver Broncos",
+      "pos": "DST",
+      "team": "DEN",
+      "page_type": "redraft-overall"
+    },
+    {
+      "id": "8090",
+      "ecr": "163",
+      "player": "Denver Broncos",
+      "pos": "DST",
+      "team": "DEN",
+      "page_type": "redraft-dst"
     },
     {
       "id": "28401",
@@ -2738,24 +2738,8 @@
       "page_type": "redraft-wr"
     },
     {
-      "id": "19647",
-      "ecr": "172",
-      "player": "Rico Dowdle",
-      "pos": "RB",
-      "team": "PIT",
-      "page_type": "redraft-overall"
-    },
-    {
-      "id": "19647",
-      "ecr": "172",
-      "player": "Rico Dowdle",
-      "pos": "RB",
-      "team": "PIT",
-      "page_type": "redraft-rb"
-    },
-    {
       "id": "22967",
-      "ecr": "173",
+      "ecr": "172",
       "player": "Darnell Washington",
       "pos": "TE",
       "team": "PIT",
@@ -2763,11 +2747,27 @@
     },
     {
       "id": "22967",
-      "ecr": "173",
+      "ecr": "172",
       "player": "Darnell Washington",
       "pos": "TE",
       "team": "PIT",
       "page_type": "redraft-te"
+    },
+    {
+      "id": "19647",
+      "ecr": "173",
+      "player": "Rico Dowdle",
+      "pos": "RB",
+      "team": "PIT",
+      "page_type": "redraft-overall"
+    },
+    {
+      "id": "19647",
+      "ecr": "173",
+      "player": "Rico Dowdle",
+      "pos": "RB",
+      "team": "PIT",
+      "page_type": "redraft-rb"
     },
     {
       "id": "8150",
@@ -3266,8 +3266,24 @@
       "page_type": "redraft-dst"
     },
     {
-      "id": "26055",
+      "id": "24901",
       "ecr": "205",
+      "player": "Bam Knight",
+      "pos": "RB",
+      "team": "ARI",
+      "page_type": "redraft-overall"
+    },
+    {
+      "id": "24901",
+      "ecr": "205",
+      "player": "Bam Knight",
+      "pos": "RB",
+      "team": "ARI",
+      "page_type": "redraft-rb"
+    },
+    {
+      "id": "26055",
+      "ecr": "206",
       "player": "Kenyon Sadiq",
       "pos": "TE",
       "team": "NYJ",
@@ -3275,7 +3291,7 @@
     },
     {
       "id": "26055",
-      "ecr": "205",
+      "ecr": "206",
       "player": "Kenyon Sadiq",
       "pos": "TE",
       "team": "NYJ",
@@ -3283,7 +3299,7 @@
     },
     {
       "id": "26019",
-      "ecr": "206",
+      "ecr": "207",
       "player": "Keon Coleman",
       "pos": "WR",
       "team": "BUF",
@@ -3291,27 +3307,11 @@
     },
     {
       "id": "26019",
-      "ecr": "206",
+      "ecr": "207",
       "player": "Keon Coleman",
       "pos": "WR",
       "team": "BUF",
       "page_type": "redraft-wr"
-    },
-    {
-      "id": "24901",
-      "ecr": "207",
-      "player": "Bam Knight",
-      "pos": "RB",
-      "team": "ARI",
-      "page_type": "redraft-overall"
-    },
-    {
-      "id": "24901",
-      "ecr": "207",
-      "player": "Bam Knight",
-      "pos": "RB",
-      "team": "ARI",
-      "page_type": "redraft-rb"
     },
     {
       "id": "19278",
@@ -3586,24 +3586,8 @@
       "page_type": "redraft-wr"
     },
     {
-      "id": "23065",
-      "ecr": "225",
-      "player": "TreVeyon Henderson",
-      "pos": "RB",
-      "team": "NE",
-      "page_type": "redraft-overall"
-    },
-    {
-      "id": "23065",
-      "ecr": "225",
-      "player": "TreVeyon Henderson",
-      "pos": "RB",
-      "team": "NE",
-      "page_type": "redraft-rb"
-    },
-    {
       "id": "22756",
-      "ecr": "226",
+      "ecr": "225",
       "player": "Charlie Kolar",
       "pos": "TE",
       "team": "LAC",
@@ -3611,31 +3595,31 @@
     },
     {
       "id": "22756",
-      "ecr": "226",
+      "ecr": "225",
       "player": "Charlie Kolar",
       "pos": "TE",
       "team": "LAC",
       "page_type": "redraft-te"
     },
     {
-      "id": "25987",
-      "ecr": "227",
-      "player": "Jaylen Wright",
+      "id": "23065",
+      "ecr": "226",
+      "player": "TreVeyon Henderson",
       "pos": "RB",
-      "team": "MIA",
+      "team": "NE",
       "page_type": "redraft-overall"
     },
     {
-      "id": "25987",
-      "ecr": "227",
-      "player": "Jaylen Wright",
+      "id": "23065",
+      "ecr": "226",
+      "player": "TreVeyon Henderson",
       "pos": "RB",
-      "team": "MIA",
+      "team": "NE",
       "page_type": "redraft-rb"
     },
     {
       "id": "16483",
-      "ecr": "228",
+      "ecr": "227",
       "player": "Austin Ekeler",
       "pos": "RB",
       "team": "WAS",
@@ -3643,31 +3627,31 @@
     },
     {
       "id": "16483",
-      "ecr": "228",
+      "ecr": "227",
       "player": "Austin Ekeler",
       "pos": "RB",
       "team": "WAS",
       "page_type": "redraft-rb"
     },
     {
-      "id": "26309",
-      "ecr": "229",
-      "player": "Sione Vaki",
+      "id": "25987",
+      "ecr": "228",
+      "player": "Jaylen Wright",
       "pos": "RB",
-      "team": "DET",
+      "team": "MIA",
       "page_type": "redraft-overall"
     },
     {
-      "id": "26309",
-      "ecr": "229",
-      "player": "Sione Vaki",
+      "id": "25987",
+      "ecr": "228",
+      "player": "Jaylen Wright",
       "pos": "RB",
-      "team": "DET",
+      "team": "MIA",
       "page_type": "redraft-rb"
     },
     {
       "id": "23000",
-      "ecr": "230",
+      "ecr": "229",
       "player": "Brian Thomas Jr.",
       "pos": "WR",
       "team": "JAC",
@@ -3675,7 +3659,7 @@
     },
     {
       "id": "23000",
-      "ecr": "230",
+      "ecr": "229",
       "player": "Brian Thomas Jr.",
       "pos": "WR",
       "team": "JAC",
@@ -3683,7 +3667,7 @@
     },
     {
       "id": "28067",
-      "ecr": "231",
+      "ecr": "230",
       "player": "Kevin Coleman Jr.",
       "pos": "WR",
       "team": "MIA",
@@ -3691,11 +3675,27 @@
     },
     {
       "id": "28067",
-      "ecr": "231",
+      "ecr": "230",
       "player": "Kevin Coleman Jr.",
       "pos": "WR",
       "team": "MIA",
       "page_type": "redraft-wr"
+    },
+    {
+      "id": "26309",
+      "ecr": "231",
+      "player": "Sione Vaki",
+      "pos": "RB",
+      "team": "DET",
+      "page_type": "redraft-overall"
+    },
+    {
+      "id": "26309",
+      "ecr": "231",
+      "player": "Sione Vaki",
+      "pos": "RB",
+      "team": "DET",
+      "page_type": "redraft-rb"
     },
     {
       "id": "17575",
@@ -3794,8 +3794,56 @@
       "page_type": "redraft-wr"
     },
     {
-      "id": "16421",
+      "id": "24740",
       "ecr": "238",
+      "player": "Tanner McKee",
+      "pos": "QB",
+      "team": "PHI",
+      "page_type": "redraft-overall"
+    },
+    {
+      "id": "24740",
+      "ecr": "238",
+      "player": "Tanner McKee",
+      "pos": "QB",
+      "team": "PHI",
+      "page_type": "redraft-qb"
+    },
+    {
+      "id": "23046",
+      "ecr": "239",
+      "player": "Drake Maye",
+      "pos": "QB",
+      "team": "NE",
+      "page_type": "redraft-overall"
+    },
+    {
+      "id": "23046",
+      "ecr": "239",
+      "player": "Drake Maye",
+      "pos": "QB",
+      "team": "NE",
+      "page_type": "redraft-qb"
+    },
+    {
+      "id": "22930",
+      "ecr": "240",
+      "player": "Will Shipley",
+      "pos": "RB",
+      "team": "PHI",
+      "page_type": "redraft-overall"
+    },
+    {
+      "id": "22930",
+      "ecr": "240",
+      "player": "Will Shipley",
+      "pos": "RB",
+      "team": "PHI",
+      "page_type": "redraft-rb"
+    },
+    {
+      "id": "16421",
+      "ecr": "241",
       "player": "Alvin Kamara",
       "pos": "RB",
       "team": "NO",
@@ -3803,47 +3851,15 @@
     },
     {
       "id": "16421",
-      "ecr": "238",
+      "ecr": "241",
       "player": "Alvin Kamara",
       "pos": "RB",
       "team": "NO",
       "page_type": "redraft-rb"
     },
     {
-      "id": "24740",
-      "ecr": "239",
-      "player": "Tanner McKee",
-      "pos": "QB",
-      "team": "PHI",
-      "page_type": "redraft-overall"
-    },
-    {
-      "id": "24740",
-      "ecr": "239",
-      "player": "Tanner McKee",
-      "pos": "QB",
-      "team": "PHI",
-      "page_type": "redraft-qb"
-    },
-    {
-      "id": "23046",
-      "ecr": "240",
-      "player": "Drake Maye",
-      "pos": "QB",
-      "team": "NE",
-      "page_type": "redraft-overall"
-    },
-    {
-      "id": "23046",
-      "ecr": "240",
-      "player": "Drake Maye",
-      "pos": "QB",
-      "team": "NE",
-      "page_type": "redraft-qb"
-    },
-    {
       "id": "24687",
-      "ecr": "241",
+      "ecr": "242",
       "player": "Rashid Shaheed",
       "pos": "WR",
       "team": "SEA",
@@ -3851,7 +3867,7 @@
     },
     {
       "id": "24687",
-      "ecr": "241",
+      "ecr": "242",
       "player": "Rashid Shaheed",
       "pos": "WR",
       "team": "SEA",
@@ -3859,7 +3875,7 @@
     },
     {
       "id": "8110",
-      "ecr": "242",
+      "ecr": "243",
       "player": "Green Bay Packers",
       "pos": "DST",
       "team": "GB",
@@ -3867,47 +3883,15 @@
     },
     {
       "id": "8110",
-      "ecr": "242",
+      "ecr": "243",
       "player": "Green Bay Packers",
       "pos": "DST",
       "team": "GB",
       "page_type": "redraft-dst"
     },
     {
-      "id": "22930",
-      "ecr": "243",
-      "player": "Will Shipley",
-      "pos": "RB",
-      "team": "PHI",
-      "page_type": "redraft-overall"
-    },
-    {
-      "id": "22930",
-      "ecr": "243",
-      "player": "Will Shipley",
-      "pos": "RB",
-      "team": "PHI",
-      "page_type": "redraft-rb"
-    },
-    {
-      "id": "20094",
-      "ecr": "244",
-      "player": "Brian Robinson Jr.",
-      "pos": "RB",
-      "team": "ATL",
-      "page_type": "redraft-overall"
-    },
-    {
-      "id": "20094",
-      "ecr": "244",
-      "player": "Brian Robinson Jr.",
-      "pos": "RB",
-      "team": "ATL",
-      "page_type": "redraft-rb"
-    },
-    {
       "id": "17258",
-      "ecr": "245",
+      "ecr": "244",
       "player": "Calvin Ridley",
       "pos": "WR",
       "team": "TEN",
@@ -3915,11 +3899,27 @@
     },
     {
       "id": "17258",
-      "ecr": "245",
+      "ecr": "244",
       "player": "Calvin Ridley",
       "pos": "WR",
       "team": "TEN",
       "page_type": "redraft-wr"
+    },
+    {
+      "id": "20094",
+      "ecr": "245",
+      "player": "Brian Robinson Jr.",
+      "pos": "RB",
+      "team": "ATL",
+      "page_type": "redraft-overall"
+    },
+    {
+      "id": "20094",
+      "ecr": "245",
+      "player": "Brian Robinson Jr.",
+      "pos": "RB",
+      "team": "ATL",
+      "page_type": "redraft-rb"
     },
     {
       "id": "22997",
@@ -3986,24 +3986,8 @@
       "page_type": "redraft-rb"
     },
     {
-      "id": "22986",
-      "ecr": "250",
-      "player": "Chris Rodriguez Jr.",
-      "pos": "RB",
-      "team": "JAC",
-      "page_type": "redraft-overall"
-    },
-    {
-      "id": "22986",
-      "ecr": "250",
-      "player": "Chris Rodriguez Jr.",
-      "pos": "RB",
-      "team": "JAC",
-      "page_type": "redraft-rb"
-    },
-    {
       "id": "27487",
-      "ecr": "251",
+      "ecr": "250",
       "player": "Kyle Williams",
       "pos": "WR",
       "team": "NE",
@@ -4011,7 +3995,7 @@
     },
     {
       "id": "27487",
-      "ecr": "251",
+      "ecr": "250",
       "player": "Kyle Williams",
       "pos": "WR",
       "team": "NE",
@@ -4019,7 +4003,7 @@
     },
     {
       "id": "27866",
-      "ecr": "252",
+      "ecr": "251",
       "player": "Darius Cooper",
       "pos": "WR",
       "team": "PHI",
@@ -4027,7 +4011,7 @@
     },
     {
       "id": "27866",
-      "ecr": "252",
+      "ecr": "251",
       "player": "Darius Cooper",
       "pos": "WR",
       "team": "PHI",
@@ -4035,7 +4019,7 @@
     },
     {
       "id": "27445",
-      "ecr": "253",
+      "ecr": "252",
       "player": "Efton Chism III",
       "pos": "WR",
       "team": "NE",
@@ -4043,7 +4027,7 @@
     },
     {
       "id": "27445",
-      "ecr": "253",
+      "ecr": "252",
       "player": "Efton Chism III",
       "pos": "WR",
       "team": "NE",
@@ -4051,7 +4035,7 @@
     },
     {
       "id": "28141",
-      "ecr": "254",
+      "ecr": "253",
       "player": "Reggie Virgil",
       "pos": "WR",
       "team": "ARI",
@@ -4059,7 +4043,7 @@
     },
     {
       "id": "28141",
-      "ecr": "254",
+      "ecr": "253",
       "player": "Reggie Virgil",
       "pos": "WR",
       "team": "ARI",
@@ -4067,7 +4051,7 @@
     },
     {
       "id": "13029",
-      "ecr": "255",
+      "ecr": "254",
       "player": "Chris Boswell",
       "pos": "K",
       "team": "PIT",
@@ -4075,11 +4059,27 @@
     },
     {
       "id": "13029",
-      "ecr": "255",
+      "ecr": "254",
       "player": "Chris Boswell",
       "pos": "K",
       "team": "PIT",
       "page_type": "redraft-k"
+    },
+    {
+      "id": "22986",
+      "ecr": "255",
+      "player": "Chris Rodriguez Jr.",
+      "pos": "RB",
+      "team": "JAC",
+      "page_type": "redraft-overall"
+    },
+    {
+      "id": "22986",
+      "ecr": "255",
+      "player": "Chris Rodriguez Jr.",
+      "pos": "RB",
+      "team": "JAC",
+      "page_type": "redraft-rb"
     },
     {
       "id": "23901",
@@ -4210,24 +4210,8 @@
       "page_type": "redraft-rb"
     },
     {
-      "id": "19252",
-      "ecr": "264",
-      "player": "Brandon Aiyuk",
-      "pos": "WR",
-      "team": "WAS",
-      "page_type": "redraft-overall"
-    },
-    {
-      "id": "19252",
-      "ecr": "264",
-      "player": "Brandon Aiyuk",
-      "pos": "WR",
-      "team": "WAS",
-      "page_type": "redraft-wr"
-    },
-    {
       "id": "26191",
-      "ecr": "265",
+      "ecr": "264",
       "player": "Ray Davis",
       "pos": "RB",
       "team": "BUF",
@@ -4235,11 +4219,27 @@
     },
     {
       "id": "26191",
-      "ecr": "265",
+      "ecr": "264",
       "player": "Ray Davis",
       "pos": "RB",
       "team": "BUF",
       "page_type": "redraft-rb"
+    },
+    {
+      "id": "19252",
+      "ecr": "265",
+      "player": "Brandon Aiyuk",
+      "pos": "WR",
+      "team": "WAS",
+      "page_type": "redraft-overall"
+    },
+    {
+      "id": "19252",
+      "ecr": "265",
+      "player": "Brandon Aiyuk",
+      "pos": "WR",
+      "team": "WAS",
+      "page_type": "redraft-wr"
     },
     {
       "id": "8190",
@@ -4274,24 +4274,8 @@
       "page_type": "redraft-qb"
     },
     {
-      "id": "24177",
-      "ecr": "268",
-      "player": "Jalen Nailor",
-      "pos": "WR",
-      "team": "LV",
-      "page_type": "redraft-overall"
-    },
-    {
-      "id": "24177",
-      "ecr": "268",
-      "player": "Jalen Nailor",
-      "pos": "WR",
-      "team": "LV",
-      "page_type": "redraft-wr"
-    },
-    {
       "id": "27165",
-      "ecr": "269",
+      "ecr": "268",
       "player": "Kaleb Johnson",
       "pos": "RB",
       "team": "GB",
@@ -4299,11 +4283,27 @@
     },
     {
       "id": "27165",
-      "ecr": "269",
+      "ecr": "268",
       "player": "Kaleb Johnson",
       "pos": "RB",
       "team": "GB",
       "page_type": "redraft-rb"
+    },
+    {
+      "id": "24177",
+      "ecr": "269",
+      "player": "Jalen Nailor",
+      "pos": "WR",
+      "team": "LV",
+      "page_type": "redraft-overall"
+    },
+    {
+      "id": "24177",
+      "ecr": "269",
+      "player": "Jalen Nailor",
+      "pos": "WR",
+      "team": "LV",
+      "page_type": "redraft-wr"
     },
     {
       "id": "8020",
@@ -4642,24 +4642,8 @@
       "page_type": "redraft-wr"
     },
     {
-      "id": "26355",
-      "ecr": "291",
-      "player": "Kimani Vidal",
-      "pos": "RB",
-      "team": "LAC",
-      "page_type": "redraft-overall"
-    },
-    {
-      "id": "26355",
-      "ecr": "291",
-      "player": "Kimani Vidal",
-      "pos": "RB",
-      "team": "LAC",
-      "page_type": "redraft-rb"
-    },
-    {
       "id": "23196",
-      "ecr": "292",
+      "ecr": "291",
       "player": "Simi Fehoko",
       "pos": "WR",
       "team": "ARI",
@@ -4667,11 +4651,27 @@
     },
     {
       "id": "23196",
-      "ecr": "292",
+      "ecr": "291",
       "player": "Simi Fehoko",
       "pos": "WR",
       "team": "ARI",
       "page_type": "redraft-wr"
+    },
+    {
+      "id": "26355",
+      "ecr": "292",
+      "player": "Kimani Vidal",
+      "pos": "RB",
+      "team": "LAC",
+      "page_type": "redraft-overall"
+    },
+    {
+      "id": "26355",
+      "ecr": "292",
+      "player": "Kimani Vidal",
+      "pos": "RB",
+      "team": "LAC",
+      "page_type": "redraft-rb"
     },
     {
       "id": "27097",
@@ -4994,24 +4994,8 @@
       "page_type": "redraft-te"
     },
     {
-      "id": "24333",
-      "ecr": "313",
-      "player": "Isiah Pacheco",
-      "pos": "RB",
-      "team": "DET",
-      "page_type": "redraft-overall"
-    },
-    {
-      "id": "24333",
-      "ecr": "313",
-      "player": "Isiah Pacheco",
-      "pos": "RB",
-      "team": "DET",
-      "page_type": "redraft-rb"
-    },
-    {
       "id": "26022",
-      "ecr": "314",
+      "ecr": "313",
       "player": "Tory Horton",
       "pos": "WR",
       "team": "SEA",
@@ -5019,7 +5003,7 @@
     },
     {
       "id": "26022",
-      "ecr": "314",
+      "ecr": "313",
       "player": "Tory Horton",
       "pos": "WR",
       "team": "SEA",
@@ -5027,7 +5011,7 @@
     },
     {
       "id": "27993",
-      "ecr": "315",
+      "ecr": "314",
       "player": "Max Klare",
       "pos": "TE",
       "team": "LAR",
@@ -5035,31 +5019,15 @@
     },
     {
       "id": "27993",
-      "ecr": "315",
+      "ecr": "314",
       "player": "Max Klare",
       "pos": "TE",
       "team": "LAR",
       "page_type": "redraft-te"
     },
     {
-      "id": "25323",
-      "ecr": "316",
-      "player": "Tyjae Spears",
-      "pos": "RB",
-      "team": "TEN",
-      "page_type": "redraft-overall"
-    },
-    {
-      "id": "25323",
-      "ecr": "316",
-      "player": "Tyjae Spears",
-      "pos": "RB",
-      "team": "TEN",
-      "page_type": "redraft-rb"
-    },
-    {
       "id": "25393",
-      "ecr": "317",
+      "ecr": "315",
       "player": "Trevor Etienne",
       "pos": "RB",
       "team": "CAR",
@@ -5067,42 +5035,74 @@
     },
     {
       "id": "25393",
-      "ecr": "317",
+      "ecr": "315",
       "player": "Trevor Etienne",
       "pos": "RB",
       "team": "CAR",
       "page_type": "redraft-rb"
     },
     {
-      "id": "23118",
-      "ecr": "318",
-      "player": "MarShawn Lloyd",
+      "id": "24333",
+      "ecr": "316",
+      "player": "Isiah Pacheco",
       "pos": "RB",
-      "team": "GB",
+      "team": "DET",
       "page_type": "redraft-overall"
     },
     {
-      "id": "23118",
-      "ecr": "318",
-      "player": "MarShawn Lloyd",
+      "id": "24333",
+      "ecr": "316",
+      "player": "Isiah Pacheco",
       "pos": "RB",
-      "team": "GB",
+      "team": "DET",
       "page_type": "redraft-rb"
     },
     {
-      "id": "24343",
-      "ecr": "319",
-      "player": "Nicholas Singleton",
+      "id": "13924",
+      "ecr": "317",
+      "player": "Ameer Abdullah",
+      "pos": "RB",
+      "team": "JAC",
+      "page_type": "redraft-overall"
+    },
+    {
+      "id": "13924",
+      "ecr": "317",
+      "player": "Ameer Abdullah",
+      "pos": "RB",
+      "team": "JAC",
+      "page_type": "redraft-rb"
+    },
+    {
+      "id": "25323",
+      "ecr": "318",
+      "player": "Tyjae Spears",
       "pos": "RB",
       "team": "TEN",
       "page_type": "redraft-overall"
     },
     {
-      "id": "24343",
-      "ecr": "319",
-      "player": "Nicholas Singleton",
+      "id": "25323",
+      "ecr": "318",
+      "player": "Tyjae Spears",
       "pos": "RB",
       "team": "TEN",
+      "page_type": "redraft-rb"
+    },
+    {
+      "id": "23118",
+      "ecr": "319",
+      "player": "MarShawn Lloyd",
+      "pos": "RB",
+      "team": "GB",
+      "page_type": "redraft-overall"
+    },
+    {
+      "id": "23118",
+      "ecr": "319",
+      "player": "MarShawn Lloyd",
+      "pos": "RB",
+      "team": "GB",
       "page_type": "redraft-rb"
     },
     {
@@ -5138,19 +5138,19 @@
       "page_type": "redraft-k"
     },
     {
-      "id": "13924",
+      "id": "24343",
       "ecr": "322",
-      "player": "Ameer Abdullah",
+      "player": "Nicholas Singleton",
       "pos": "RB",
-      "team": "JAC",
+      "team": "TEN",
       "page_type": "redraft-overall"
     },
     {
-      "id": "13924",
+      "id": "24343",
       "ecr": "322",
-      "player": "Ameer Abdullah",
+      "player": "Nicholas Singleton",
       "pos": "RB",
-      "team": "JAC",
+      "team": "TEN",
       "page_type": "redraft-rb"
     },
     {
@@ -5202,40 +5202,8 @@
       "page_type": "redraft-qb"
     },
     {
-      "id": "19483",
-      "ecr": "326",
-      "player": "Van Jefferson",
-      "pos": "WR",
-      "team": "WAS",
-      "page_type": "redraft-overall"
-    },
-    {
-      "id": "19483",
-      "ecr": "326",
-      "player": "Van Jefferson",
-      "pos": "WR",
-      "team": "WAS",
-      "page_type": "redraft-wr"
-    },
-    {
-      "id": "26037",
-      "ecr": "327",
-      "player": "Colbie Young",
-      "pos": "WR",
-      "team": "CIN",
-      "page_type": "redraft-overall"
-    },
-    {
-      "id": "26037",
-      "ecr": "327",
-      "player": "Colbie Young",
-      "pos": "WR",
-      "team": "CIN",
-      "page_type": "redraft-wr"
-    },
-    {
       "id": "27444",
-      "ecr": "328",
+      "ecr": "326",
       "player": "Josh Williams",
       "pos": "RB",
       "team": "TB",
@@ -5243,11 +5211,43 @@
     },
     {
       "id": "27444",
-      "ecr": "328",
+      "ecr": "326",
       "player": "Josh Williams",
       "pos": "RB",
       "team": "TB",
       "page_type": "redraft-rb"
+    },
+    {
+      "id": "19483",
+      "ecr": "327",
+      "player": "Van Jefferson",
+      "pos": "WR",
+      "team": "WAS",
+      "page_type": "redraft-overall"
+    },
+    {
+      "id": "19483",
+      "ecr": "327",
+      "player": "Van Jefferson",
+      "pos": "WR",
+      "team": "WAS",
+      "page_type": "redraft-wr"
+    },
+    {
+      "id": "26037",
+      "ecr": "328",
+      "player": "Colbie Young",
+      "pos": "WR",
+      "team": "CIN",
+      "page_type": "redraft-overall"
+    },
+    {
+      "id": "26037",
+      "ecr": "328",
+      "player": "Colbie Young",
+      "pos": "WR",
+      "team": "CIN",
+      "page_type": "redraft-wr"
     },
     {
       "id": "19794",
@@ -5282,19 +5282,19 @@
       "page_type": "redraft-te"
     },
     {
-      "id": "24360",
+      "id": "25654",
       "ecr": "331",
-      "player": "Kendre Miller",
+      "player": "Emari Demercado",
       "pos": "RB",
-      "team": "DAL",
+      "team": "HOU",
       "page_type": "redraft-overall"
     },
     {
-      "id": "24360",
+      "id": "25654",
       "ecr": "331",
-      "player": "Kendre Miller",
+      "player": "Emari Demercado",
       "pos": "RB",
-      "team": "DAL",
+      "team": "HOU",
       "page_type": "redraft-rb"
     },
     {
@@ -5394,8 +5394,24 @@
       "page_type": "redraft-dst"
     },
     {
-      "id": "13890",
+      "id": "23310",
       "ecr": "338",
+      "player": "Kenny Gainwell",
+      "pos": "RB",
+      "team": "TB",
+      "page_type": "redraft-overall"
+    },
+    {
+      "id": "23310",
+      "ecr": "338",
+      "player": "Kenny Gainwell",
+      "pos": "RB",
+      "team": "TB",
+      "page_type": "redraft-rb"
+    },
+    {
+      "id": "13890",
+      "ecr": "339",
       "player": "Marcus Mariota",
       "pos": "QB",
       "team": "WAS",
@@ -5403,7 +5419,7 @@
     },
     {
       "id": "13890",
-      "ecr": "338",
+      "ecr": "339",
       "player": "Marcus Mariota",
       "pos": "QB",
       "team": "WAS",
@@ -5411,7 +5427,7 @@
     },
     {
       "id": "23096",
-      "ecr": "339",
+      "ecr": "340",
       "player": "Tyler Shough",
       "pos": "QB",
       "team": "NO",
@@ -5419,7 +5435,7 @@
     },
     {
       "id": "23096",
-      "ecr": "339",
+      "ecr": "340",
       "player": "Tyler Shough",
       "pos": "QB",
       "team": "NO",
@@ -5427,7 +5443,7 @@
     },
     {
       "id": "26012",
-      "ecr": "340",
+      "ecr": "341",
       "player": "Malik Benson",
       "pos": "WR",
       "team": "LV",
@@ -5435,7 +5451,7 @@
     },
     {
       "id": "26012",
-      "ecr": "340",
+      "ecr": "341",
       "player": "Malik Benson",
       "pos": "WR",
       "team": "LV",
@@ -5443,7 +5459,7 @@
     },
     {
       "id": "16712",
-      "ecr": "341",
+      "ecr": "342",
       "player": "Harrison Butker",
       "pos": "K",
       "team": "KC",
@@ -5451,7 +5467,7 @@
     },
     {
       "id": "16712",
-      "ecr": "341",
+      "ecr": "342",
       "player": "Harrison Butker",
       "pos": "K",
       "team": "KC",
@@ -5459,7 +5475,7 @@
     },
     {
       "id": "27463",
-      "ecr": "342",
+      "ecr": "343",
       "player": "Elijah Sarratt",
       "pos": "WR",
       "team": "BAL",
@@ -5467,7 +5483,7 @@
     },
     {
       "id": "27463",
-      "ecr": "342",
+      "ecr": "343",
       "player": "Elijah Sarratt",
       "pos": "WR",
       "team": "BAL",
@@ -5475,7 +5491,7 @@
     },
     {
       "id": "28155",
-      "ecr": "343",
+      "ecr": "344",
       "player": "Josh Cuevas",
       "pos": "TE",
       "team": "BAL",
@@ -5483,29 +5499,13 @@
     },
     {
       "id": "28155",
-      "ecr": "343",
+      "ecr": "344",
       "player": "Josh Cuevas",
       "pos": "TE",
       "team": "BAL",
       "page_type": "redraft-te"
     },
     {
-      "id": "23310",
-      "ecr": "344",
-      "player": "Kenny Gainwell",
-      "pos": "RB",
-      "team": "TB",
-      "page_type": "redraft-overall"
-    },
-    {
-      "id": "23310",
-      "ecr": "344",
-      "player": "Kenny Gainwell",
-      "pos": "RB",
-      "team": "TB",
-      "page_type": "redraft-rb"
-    },
-    {
       "id": "9300",
       "ecr": "345",
       "player": "Joe Flacco",
@@ -5554,40 +5554,8 @@
       "page_type": "redraft-te"
     },
     {
-      "id": "25654",
-      "ecr": "348",
-      "player": "Emari Demercado",
-      "pos": "RB",
-      "team": "HOU",
-      "page_type": "redraft-overall"
-    },
-    {
-      "id": "25654",
-      "ecr": "348",
-      "player": "Emari Demercado",
-      "pos": "RB",
-      "team": "HOU",
-      "page_type": "redraft-rb"
-    },
-    {
-      "id": "24367",
-      "ecr": "349",
-      "player": "Adam Randall",
-      "pos": "RB",
-      "team": "BAL",
-      "page_type": "redraft-overall"
-    },
-    {
-      "id": "24367",
-      "ecr": "349",
-      "player": "Adam Randall",
-      "pos": "RB",
-      "team": "BAL",
-      "page_type": "redraft-rb"
-    },
-    {
       "id": "26136",
-      "ecr": "350",
+      "ecr": "348",
       "player": "Xavier Legette",
       "pos": "WR",
       "team": "CAR",
@@ -5595,7 +5563,7 @@
     },
     {
       "id": "26136",
-      "ecr": "350",
+      "ecr": "348",
       "player": "Xavier Legette",
       "pos": "WR",
       "team": "CAR",
@@ -5603,7 +5571,7 @@
     },
     {
       "id": "27911",
-      "ecr": "351",
+      "ecr": "349",
       "player": "Max Hurleman",
       "pos": "WR",
       "team": "PIT",
@@ -5611,11 +5579,43 @@
     },
     {
       "id": "27911",
-      "ecr": "351",
+      "ecr": "349",
       "player": "Max Hurleman",
       "pos": "WR",
       "team": "PIT",
       "page_type": "redraft-wr"
+    },
+    {
+      "id": "24360",
+      "ecr": "350",
+      "player": "Kendre Miller",
+      "pos": "RB",
+      "team": "DAL",
+      "page_type": "redraft-overall"
+    },
+    {
+      "id": "24360",
+      "ecr": "350",
+      "player": "Kendre Miller",
+      "pos": "RB",
+      "team": "DAL",
+      "page_type": "redraft-rb"
+    },
+    {
+      "id": "28109",
+      "ecr": "351",
+      "player": "J'Mari Taylor",
+      "pos": "RB",
+      "team": "JAC",
+      "page_type": "redraft-overall"
+    },
+    {
+      "id": "28109",
+      "ecr": "351",
+      "player": "J'Mari Taylor",
+      "pos": "RB",
+      "team": "JAC",
+      "page_type": "redraft-rb"
     },
     {
       "id": "24352",
@@ -5634,19 +5634,19 @@
       "page_type": "redraft-rb"
     },
     {
-      "id": "16425",
+      "id": "24367",
       "ecr": "353",
-      "player": "Kareem Hunt",
+      "player": "Adam Randall",
       "pos": "RB",
-      "team": "FA",
+      "team": "BAL",
       "page_type": "redraft-overall"
     },
     {
-      "id": "16425",
+      "id": "24367",
       "ecr": "353",
-      "player": "Kareem Hunt",
+      "player": "Adam Randall",
       "pos": "RB",
-      "team": "FA",
+      "team": "BAL",
       "page_type": "redraft-rb"
     },
     {
@@ -5698,8 +5698,24 @@
       "page_type": "redraft-te"
     },
     {
-      "id": "27805",
+      "id": "25876",
       "ecr": "357",
+      "player": "Jaleel McLaughlin",
+      "pos": "RB",
+      "team": "LAC",
+      "page_type": "redraft-overall"
+    },
+    {
+      "id": "25876",
+      "ecr": "357",
+      "player": "Jaleel McLaughlin",
+      "pos": "RB",
+      "team": "LAC",
+      "page_type": "redraft-rb"
+    },
+    {
+      "id": "27805",
+      "ecr": "358",
       "player": "Myles Price",
       "pos": "WR",
       "team": "MIN",
@@ -5707,31 +5723,31 @@
     },
     {
       "id": "27805",
-      "ecr": "357",
+      "ecr": "358",
       "player": "Myles Price",
       "pos": "WR",
       "team": "MIN",
       "page_type": "redraft-wr"
     },
     {
-      "id": "25876",
-      "ecr": "358",
-      "player": "Jaleel McLaughlin",
+      "id": "16425",
+      "ecr": "359",
+      "player": "Kareem Hunt",
       "pos": "RB",
-      "team": "LAC",
+      "team": "FA",
       "page_type": "redraft-overall"
     },
     {
-      "id": "25876",
-      "ecr": "358",
-      "player": "Jaleel McLaughlin",
+      "id": "16425",
+      "ecr": "359",
+      "player": "Kareem Hunt",
       "pos": "RB",
-      "team": "LAC",
+      "team": "FA",
       "page_type": "redraft-rb"
     },
     {
       "id": "27285",
-      "ecr": "359",
+      "ecr": "360",
       "player": "LeQuint Allen Jr.",
       "pos": "RB",
       "team": "JAC",
@@ -5739,7 +5755,7 @@
     },
     {
       "id": "27285",
-      "ecr": "359",
+      "ecr": "360",
       "player": "LeQuint Allen Jr.",
       "pos": "RB",
       "team": "JAC",
@@ -5747,7 +5763,7 @@
     },
     {
       "id": "25693",
-      "ecr": "360",
+      "ecr": "361",
       "player": "Jacob Saylors",
       "pos": "RB",
       "team": "DET",
@@ -5755,47 +5771,15 @@
     },
     {
       "id": "25693",
-      "ecr": "360",
+      "ecr": "361",
       "player": "Jacob Saylors",
       "pos": "RB",
       "team": "DET",
-      "page_type": "redraft-rb"
-    },
-    {
-      "id": "27310",
-      "ecr": "361",
-      "player": "Jordan James",
-      "pos": "RB",
-      "team": "SF",
-      "page_type": "redraft-overall"
-    },
-    {
-      "id": "27310",
-      "ecr": "361",
-      "player": "Jordan James",
-      "pos": "RB",
-      "team": "SF",
-      "page_type": "redraft-rb"
-    },
-    {
-      "id": "28109",
-      "ecr": "362",
-      "player": "J'Mari Taylor",
-      "pos": "RB",
-      "team": "JAC",
-      "page_type": "redraft-overall"
-    },
-    {
-      "id": "28109",
-      "ecr": "362",
-      "player": "J'Mari Taylor",
-      "pos": "RB",
-      "team": "JAC",
       "page_type": "redraft-rb"
     },
     {
       "id": "24345",
-      "ecr": "363",
+      "ecr": "362",
       "player": "Drew Allar",
       "pos": "QB",
       "team": "PIT",
@@ -5803,7 +5787,7 @@
     },
     {
       "id": "24345",
-      "ecr": "363",
+      "ecr": "362",
       "player": "Drew Allar",
       "pos": "QB",
       "team": "PIT",
@@ -5811,7 +5795,7 @@
     },
     {
       "id": "28126",
-      "ecr": "364",
+      "ecr": "363",
       "player": "Skyler Bell",
       "pos": "WR",
       "team": "BUF",
@@ -5819,11 +5803,27 @@
     },
     {
       "id": "28126",
-      "ecr": "364",
+      "ecr": "363",
       "player": "Skyler Bell",
       "pos": "WR",
       "team": "BUF",
       "page_type": "redraft-wr"
+    },
+    {
+      "id": "27310",
+      "ecr": "364",
+      "player": "Jordan James",
+      "pos": "RB",
+      "team": "SF",
+      "page_type": "redraft-overall"
+    },
+    {
+      "id": "27310",
+      "ecr": "364",
+      "player": "Jordan James",
+      "pos": "RB",
+      "team": "SF",
+      "page_type": "redraft-rb"
     },
     {
       "id": "25354",
@@ -5926,7 +5926,7 @@
       "ecr": "371",
       "player": "Justin Joly",
       "pos": "TE",
-      "team": "FA",
+      "team": "TEN",
       "page_type": "redraft-overall"
     },
     {
@@ -5934,7 +5934,7 @@
       "ecr": "371",
       "player": "Justin Joly",
       "pos": "TE",
-      "team": "FA",
+      "team": "TEN",
       "page_type": "redraft-te"
     },
     {
@@ -5954,24 +5954,8 @@
       "page_type": "redraft-wr"
     },
     {
-      "id": "16447",
-      "ecr": "373",
-      "player": "James Conner",
-      "pos": "RB",
-      "team": "ARI",
-      "page_type": "redraft-overall"
-    },
-    {
-      "id": "16447",
-      "ecr": "373",
-      "player": "James Conner",
-      "pos": "RB",
-      "team": "ARI",
-      "page_type": "redraft-rb"
-    },
-    {
       "id": "26638",
-      "ecr": "374",
+      "ecr": "373",
       "player": "Harrison Mevis",
       "pos": "K",
       "team": "FA",
@@ -5979,7 +5963,7 @@
     },
     {
       "id": "26638",
-      "ecr": "374",
+      "ecr": "373",
       "player": "Harrison Mevis",
       "pos": "K",
       "team": "FA",
@@ -5987,7 +5971,7 @@
     },
     {
       "id": "19539",
-      "ecr": "375",
+      "ecr": "374",
       "player": "Noah Gray",
       "pos": "TE",
       "team": "KC",
@@ -5995,7 +5979,7 @@
     },
     {
       "id": "19539",
-      "ecr": "375",
+      "ecr": "374",
       "player": "Noah Gray",
       "pos": "TE",
       "team": "KC",
@@ -6003,7 +5987,7 @@
     },
     {
       "id": "24371",
-      "ecr": "376",
+      "ecr": "375",
       "player": "Isaiah Bond",
       "pos": "WR",
       "team": "CLE",
@@ -6011,7 +5995,7 @@
     },
     {
       "id": "24371",
-      "ecr": "376",
+      "ecr": "375",
       "player": "Isaiah Bond",
       "pos": "WR",
       "team": "CLE",
@@ -6019,7 +6003,7 @@
     },
     {
       "id": "26343",
-      "ecr": "377",
+      "ecr": "376",
       "player": "Jared Wiley",
       "pos": "TE",
       "team": "KC",
@@ -6027,31 +6011,31 @@
     },
     {
       "id": "26343",
-      "ecr": "377",
+      "ecr": "376",
       "player": "Jared Wiley",
       "pos": "TE",
       "team": "KC",
       "page_type": "redraft-te"
     },
     {
-      "id": "22813",
-      "ecr": "378",
-      "player": "Elijah Mitchell",
+      "id": "16447",
+      "ecr": "377",
+      "player": "James Conner",
       "pos": "RB",
-      "team": "FA",
+      "team": "ARI",
       "page_type": "redraft-overall"
     },
     {
-      "id": "22813",
-      "ecr": "378",
-      "player": "Elijah Mitchell",
+      "id": "16447",
+      "ecr": "377",
+      "player": "James Conner",
       "pos": "RB",
-      "team": "FA",
+      "team": "ARI",
       "page_type": "redraft-rb"
     },
     {
       "id": "22833",
-      "ecr": "379",
+      "ecr": "378",
       "player": "John Bates",
       "pos": "TE",
       "team": "WAS",
@@ -6059,7 +6043,7 @@
     },
     {
       "id": "22833",
-      "ecr": "379",
+      "ecr": "378",
       "player": "John Bates",
       "pos": "TE",
       "team": "WAS",
@@ -6067,7 +6051,7 @@
     },
     {
       "id": "28403",
-      "ecr": "380",
+      "ecr": "379",
       "player": "Will Kacmarek",
       "pos": "TE",
       "team": "MIA",
@@ -6075,7 +6059,7 @@
     },
     {
       "id": "28403",
-      "ecr": "380",
+      "ecr": "379",
       "player": "Will Kacmarek",
       "pos": "TE",
       "team": "MIA",
@@ -6083,7 +6067,7 @@
     },
     {
       "id": "24238",
-      "ecr": "381",
+      "ecr": "380",
       "player": "Daniel Bellinger",
       "pos": "TE",
       "team": "TEN",
@@ -6091,11 +6075,27 @@
     },
     {
       "id": "24238",
-      "ecr": "381",
+      "ecr": "380",
       "player": "Daniel Bellinger",
       "pos": "TE",
       "team": "TEN",
       "page_type": "redraft-te"
+    },
+    {
+      "id": "22813",
+      "ecr": "381",
+      "player": "Elijah Mitchell",
+      "pos": "RB",
+      "team": "FA",
+      "page_type": "redraft-overall"
+    },
+    {
+      "id": "22813",
+      "ecr": "381",
+      "player": "Elijah Mitchell",
+      "pos": "RB",
+      "team": "FA",
+      "page_type": "redraft-rb"
     },
     {
       "id": "23104",
@@ -6130,8 +6130,24 @@
       "page_type": "redraft-qb"
     },
     {
-      "id": "28297",
+      "id": "24344",
       "ecr": "384",
+      "player": "Jaydon Blue",
+      "pos": "RB",
+      "team": "NO",
+      "page_type": "redraft-overall"
+    },
+    {
+      "id": "24344",
+      "ecr": "384",
+      "player": "Jaydon Blue",
+      "pos": "RB",
+      "team": "NO",
+      "page_type": "redraft-rb"
+    },
+    {
+      "id": "28297",
+      "ecr": "385",
       "player": "Eli Heidenreich",
       "pos": "RB",
       "team": "PIT",
@@ -6139,47 +6155,47 @@
     },
     {
       "id": "28297",
-      "ecr": "384",
+      "ecr": "385",
       "player": "Eli Heidenreich",
       "pos": "RB",
       "team": "PIT",
       "page_type": "redraft-rb"
     },
     {
-      "id": "22728",
-      "ecr": "385",
-      "player": "Michael Carter",
+      "id": "24173",
+      "ecr": "386",
+      "player": "Pierre Strong Jr.",
       "pos": "RB",
-      "team": "TEN",
+      "team": "PIT",
       "page_type": "redraft-overall"
     },
     {
-      "id": "22728",
-      "ecr": "385",
-      "player": "Michael Carter",
+      "id": "24173",
+      "ecr": "386",
+      "player": "Pierre Strong Jr.",
       "pos": "RB",
-      "team": "TEN",
+      "team": "PIT",
       "page_type": "redraft-rb"
     },
     {
-      "id": "26212",
-      "ecr": "386",
-      "player": "Tahj Brooks",
+      "id": "22728",
+      "ecr": "387",
+      "player": "Michael Carter",
       "pos": "RB",
-      "team": "CIN",
+      "team": "TEN",
       "page_type": "redraft-overall"
     },
     {
-      "id": "26212",
-      "ecr": "386",
-      "player": "Tahj Brooks",
+      "id": "22728",
+      "ecr": "387",
+      "player": "Michael Carter",
       "pos": "RB",
-      "team": "CIN",
+      "team": "TEN",
       "page_type": "redraft-rb"
     },
     {
       "id": "28133",
-      "ecr": "387",
+      "ecr": "388",
       "player": "Brenen Thompson",
       "pos": "WR",
       "team": "LAC",
@@ -6187,42 +6203,26 @@
     },
     {
       "id": "28133",
-      "ecr": "387",
+      "ecr": "388",
       "player": "Brenen Thompson",
       "pos": "WR",
       "team": "LAC",
       "page_type": "redraft-wr"
     },
     {
-      "id": "24173",
-      "ecr": "388",
-      "player": "Pierre Strong Jr.",
+      "id": "26212",
+      "ecr": "389",
+      "player": "Tahj Brooks",
       "pos": "RB",
-      "team": "PIT",
+      "team": "CIN",
       "page_type": "redraft-overall"
     },
     {
-      "id": "24173",
-      "ecr": "388",
-      "player": "Pierre Strong Jr.",
-      "pos": "RB",
-      "team": "PIT",
-      "page_type": "redraft-rb"
-    },
-    {
-      "id": "24344",
+      "id": "26212",
       "ecr": "389",
-      "player": "Jaydon Blue",
+      "player": "Tahj Brooks",
       "pos": "RB",
-      "team": "NO",
-      "page_type": "redraft-overall"
-    },
-    {
-      "id": "24344",
-      "ecr": "389",
-      "player": "Jaydon Blue",
-      "pos": "RB",
-      "team": "NO",
+      "team": "CIN",
       "page_type": "redraft-rb"
     },
     {
@@ -6306,35 +6306,35 @@
       "page_type": "redraft-dst"
     },
     {
-      "id": "23682",
+      "id": "22928",
       "ecr": "395",
-      "player": "Devin Neal",
+      "player": "Phil Mafah",
       "pos": "RB",
-      "team": "WAS",
+      "team": "NYG",
       "page_type": "redraft-overall"
     },
     {
-      "id": "23682",
+      "id": "22928",
       "ecr": "395",
-      "player": "Devin Neal",
+      "player": "Phil Mafah",
       "pos": "RB",
-      "team": "WAS",
+      "team": "NYG",
       "page_type": "redraft-rb"
     },
     {
-      "id": "22928",
+      "id": "23682",
       "ecr": "396",
-      "player": "Phil Mafah",
+      "player": "Devin Neal",
       "pos": "RB",
-      "team": "NYG",
+      "team": "WAS",
       "page_type": "redraft-overall"
     },
     {
-      "id": "22928",
+      "id": "23682",
       "ecr": "396",
-      "player": "Phil Mafah",
+      "player": "Devin Neal",
       "pos": "RB",
-      "team": "NYG",
+      "team": "WAS",
       "page_type": "redraft-rb"
     },
     {
